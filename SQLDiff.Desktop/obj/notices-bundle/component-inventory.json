@@ -1,0 +1,935 @@
+{
+  "generatedUtc": "2026-12-17T13:30:20.504032+00:00",
+  "components": [
+    {
+      "name": "@monaco-editor/loader",
+      "version": "1.7.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@monaco-editor/loader@1.7.0",
+      "license": "MIT",
+      "integrity": "sha512-gIwR1HrJrrx+vfyOhYmCZ0/JcWqG5kbfG7+d3f/C1LXk2EvzAbHSg3MQ5lO2sMlo9izoAZ04shohfKLVT6crVA=="
+    },
+    {
+      "name": "@monaco-editor/react",
+      "version": "4.7.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@monaco-editor/react@4.7.0",
+      "license": "MIT",
+      "integrity": "sha512-cyzXQCtO47ydzxpQtCGSQGOC8Gk3ZUeBXFAxD+CWXYFo5OqZyZUonFl0DwUlTyAfRHntBfw2p3w4s9R6oe1eCA=="
+    },
+    {
+      "name": "@oxc-project/types",
+      "version": "0.156.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@oxc-project/types@0.156.0",
+      "license": "MIT",
+      "integrity": "sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw=="
+    },
+    {
+      "name": "@rolldown/binding-android-arm-eabi",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/binding-android-arm-eabi@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-ia3DwAs0OsMGS7+IConptSiyk9pEXkOx/AbJ2n/lAGxH3QkWQus1t8d7gnAT38FCU2sQu8lUbeR6AiZFv4JxaA=="
+    },
+    {
+      "name": "@rolldown/binding-android-arm64",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/binding-android-arm64@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-kx5wBiMB6E7TEvpl2B9gjLU004BkvEm2Dr941BFjx/SontPwSzNuQUIoVKxHHoSjpFIfHMmcguyLOtyn0hObRg=="
+    },
+    {
+      "name": "@rolldown/binding-darwin-arm64",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/binding-darwin-arm64@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-qslZrXnKJU4cUpjoAmtAo/KQM9e2IRMlmpig6Zpwj+8KWxW8v+nkAf9216Bsek9lOC1jvg2yCjygCFo2f83msQ=="
+    },
+    {
+      "name": "@rolldown/binding-darwin-x64",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/binding-darwin-x64@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-FdF+y48ND13eAyM2mQn+85kvAqNlvRWROy2rhgA463X/0Gv4vGtazZtfaF1mRBLscYvtOlh4QnLjOWiFzX69OQ=="
+    },
+    {
+      "name": "@rolldown/binding-freebsd-x64",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/binding-freebsd-x64@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-ddjqFM5e95AgLbUPtKIS7V1KTVlA0RUgCVr5mn+/IEhsdy3pr+Vuj/HZ7nlMN2FyxIwUktOH1LEPIQXO1v9y1Q=="
+    },
+    {
+      "name": "@rolldown/binding-linux-arm-gnueabihf",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/binding-linux-arm-gnueabihf@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-tHdKWbFkFBI687iim3LIyIvyL7j66VvQYkDPss5Stn/qyE2tWkR1YD0dXmXPFKKqT/o5ZEJVsaRsWS2meQwGOA=="
+    },
+    {
+      "name": "@rolldown/binding-linux-arm64-gnu",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/binding-linux-arm64-gnu@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-FJiLGAblPBMlBEdbOqw6kW6QcXDWAf/oJu7gYs9ZJZwmg+K+/zjFLxPTIY9izJUzxzc24FHvmseyA0IvJSl17w=="
+    },
+    {
+      "name": "@rolldown/binding-linux-arm64-musl",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/binding-linux-arm64-musl@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-hrJpblMsrQ58U9veWpbXzkhV5zStunds6HWLprqq1qauvgBr1E6P+24kLj6lSLI9vjRn/RYpjprhkHQPKGWpNg=="
+    },
+    {
+      "name": "@rolldown/binding-linux-ppc64-gnu",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/binding-linux-ppc64-gnu@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-qJd/dC6j6CwLG9/s/RP2nb1RZ0GIgj7Ioj7x/SYa3RzjVrlzrmH0fhIOpfvqQDeIsdP0loi+kHaMhJzY1PBIaA=="
+    },
+    {
+      "name": "@rolldown/binding-linux-s390x-gnu",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/binding-linux-s390x-gnu@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-Vx7Xg5uUJuNcujJjI70OICaH0EYj80BtOLZTSN7uOYg8QOLlyKnaG0IW7Fn/J0IpJsaKzmDKMhOQv1JBM9m9vg=="
+    },
+    {
+      "name": "@rolldown/binding-linux-x64-gnu",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/binding-linux-x64-gnu@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-TNKhgE3uJTsTzatUSSYt0Kgo+Oa2uSlSjz4r1aEIea7HX6ULBym4fAlYUhG1i6pjNf2njfCUAfKwr6C3E9Xg1w=="
+    },
+    {
+      "name": "@rolldown/binding-linux-x64-musl",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/binding-linux-x64-musl@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-7chXdpjXZ8qG0+mIxECN3cT9kvhZ3/oZhMX6Pp876P7CDrIy8nJswva6Mq357JR7eYXfuskwZxMeV1SzoZdHrA=="
+    },
+    {
+      "name": "@rolldown/binding-openharmony-arm64",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/binding-openharmony-arm64@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-Kwjt+7uNTJK5/MDkGWGVO2KQPnj8yAV75dMpfwyHZrJSXWHrniOB0aUEWlVYf3H1hOqFLIStLdM5QXq6bnKmOQ=="
+    },
+    {
+      "name": "@rolldown/binding-win32-arm64-msvc",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/binding-win32-arm64-msvc@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-/LH6WfjDRXXJz/p5xl4TmU+jpcnwcxbKEQBW/GZE0JHfN0lGIyTtsUEGaQ/q/GikkGJ2yLKe6pwm7AnEWO8pdw=="
+    },
+    {
+      "name": "@rolldown/binding-win32-x64-msvc",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/binding-win32-x64-msvc@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-1lv1KvX0Z871zfk7vw+dnXMMnHNyDwMzWG8Kv3HxDXMOhzCX4SHc7HK319fInP0i+0p9D8brkfzL7pJOaGl+tw=="
+    },
+    {
+      "name": "@rolldown/pluginutils",
+      "version": "1.0.1",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@rolldown/pluginutils@1.0.1",
+      "license": "MIT",
+      "integrity": "sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw=="
+    },
+    {
+      "name": "@types/react-dom",
+      "version": "19.2.4",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@types/react-dom@19.2.4",
+      "license": "MIT",
+      "integrity": "sha512-Bsc+QHgp+P/F02XDzNCY9jnZNCUuLki36KT7VKrTXXLdHf+vHMNZnW1rVu5DNW/rCK+fya3DATySbLM4yhtKUw=="
+    },
+    {
+      "name": "@types/react",
+      "version": "19.2.18",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@types/react@19.2.18",
+      "license": "MIT",
+      "integrity": "sha512-AnzbBERsrLKtk2XSfTbYRLjQPdy116Sty4q+T+Bp3IC4l6jNBvreVPAHmpq9qhXQM7CXZPjLVmGMw9sy+hxQ3w=="
+    },
+    {
+      "name": "@types/trusted-types",
+      "version": "2.0.7",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/@types/trusted-types@2.0.7",
+      "license": "MIT",
+      "integrity": "sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw=="
+    },
+    {
+      "name": "csstype",
+      "version": "3.2.3",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/csstype@3.2.3",
+      "license": "MIT",
+      "integrity": "sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ=="
+    },
+    {
+      "name": "detect-libc",
+      "version": "2.1.2",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/detect-libc@2.1.2",
+      "license": "Apache-2.0",
+      "integrity": "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ=="
+    },
+    {
+      "name": "dompurify",
+      "version": "3.4.17",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/dompurify@3.4.17",
+      "license": "(MPL-2.0 OR Apache-2.0)",
+      "integrity": "sha512-B/pSlYVHQ58kqISD/yDjuJ1yfzI34m1gF4lAod2bwSRhiN4K5Cl3H8Af7hqB2PmTL911tdEudnnXn5FnhRoz0w=="
+    },
+    {
+      "name": "fdir",
+      "version": "6.5.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/fdir@6.5.0",
+      "license": "MIT",
+      "integrity": "sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg=="
+    },
+    {
+      "name": "fsevents",
+      "version": "2.3.3",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/fsevents@2.3.3",
+      "license": "MIT",
+      "integrity": "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw=="
+    },
+    {
+      "name": "lightningcss-android-arm64",
+      "version": "1.33.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/lightningcss-android-arm64@1.33.0",
+      "license": "MPL-2.0",
+      "integrity": "sha512-gEpRTalKdosp4Bb8qWtc2iOgE5SeIHlpS1up9bFq2wAyYhl1UdTObYiHe98zEM9SQvSoqQZ1IQD0JNpg3Ml5pg=="
+    },
+    {
+      "name": "lightningcss-darwin-arm64",
+      "version": "1.33.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/lightningcss-darwin-arm64@1.33.0",
+      "license": "MPL-2.0",
+      "integrity": "sha512-Sciaz8eenNTKn9b3t7+xr0ipTp9YxKQY4npwQ3mrRuL0BAVHBLyZxofhaKBAVtzmtRZ/zTyo0/to4B1uWG/Djg=="
+    },
+    {
+      "name": "lightningcss-darwin-x64",
+      "version": "1.33.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/lightningcss-darwin-x64@1.33.0",
+      "license": "MPL-2.0",
+      "integrity": "sha512-Z5UPAxzrjlWNNyGy6i65cJzzvgJ5D3T6wMvs+gWpY9d7qRhANrxqAp6LhxIgZhWEw18RfJTGcRxjuLIBr+m8XQ=="
+    },
+    {
+      "name": "lightningcss-freebsd-x64",
+      "version": "1.33.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/lightningcss-freebsd-x64@1.33.0",
+      "license": "MPL-2.0",
+      "integrity": "sha512-QQM/Ti/hQajJwCY+RiWuCZ9sdtI/XQk7nDK5vC8kkdwixezOlDgvDx7+RT+QjK6FcFT4MpsuoBnHIo/O3StRRg=="
+    },
+    {
+      "name": "lightningcss-linux-arm-gnueabihf",
+      "version": "1.33.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/lightningcss-linux-arm-gnueabihf@1.33.0",
+      "license": "MPL-2.0",
+      "integrity": "sha512-N7FVBe6iS24MlM6R/4RBTxGhQheZGs7tiQ9U32UtF75NzP5Q7xWPRqLBCKxlRQRk3rY1jCIPLzx7WzOhuUIRLQ=="
+    },
+    {
+      "name": "lightningcss-linux-arm64-gnu",
+      "version": "1.33.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/lightningcss-linux-arm64-gnu@1.33.0",
+      "license": "MPL-2.0",
+      "integrity": "sha512-j2v/itmy4HlNxlc6voKXYgBqNi0Ng2LShg4z7GufpEgs05P+2suBVyi9I6YHq5uoVFx9ETin3eCEhLVyXGQnKg=="
+    },
+    {
+      "name": "lightningcss-linux-arm64-musl",
+      "version": "1.33.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/lightningcss-linux-arm64-musl@1.33.0",
+      "license": "MPL-2.0",
+      "integrity": "sha512-yiO5ROMuYQgXbC60yjZU5CYSFZGKXL0HFATXt9mHJn1+zW55oCtMI9NfcVhYLMFDL7gV7oBPon/EmMMGg2OvtQ=="
+    },
+    {
+      "name": "lightningcss-linux-x64-gnu",
+      "version": "1.33.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/lightningcss-linux-x64-gnu@1.33.0",
+      "license": "MPL-2.0",
+      "integrity": "sha512-ar+Ju7LmcN0Jo4FpL4hpFybwNG9/3A/Br5KW2n2jyODg3MEZXaDYADdemoNS+BDNfMgKvylJLj4S5tyRActuAg=="
+    },
+    {
+      "name": "lightningcss-linux-x64-musl",
+      "version": "1.33.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/lightningcss-linux-x64-musl@1.33.0",
+      "license": "MPL-2.0",
+      "integrity": "sha512-RYiYbkokw0trfKqqzfF55lginwEPrD3OJDfTuJzFs1MK6iFnDenaz1fqLLtX4ITG3OktJQXOeTaw1awrBAlZPw=="
+    },
+    {
+      "name": "lightningcss-win32-arm64-msvc",
+      "version": "1.33.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/lightningcss-win32-arm64-msvc@1.33.0",
+      "license": "MPL-2.0",
+      "integrity": "sha512-1K+MPfLSFVpphzpdbfkhlWk6wBrTObBzS2T6db10PNOZgR9GoVsAWzwNyuhUYYbTp23j+4RrncfujZ4uAzXvwA=="
+    },
+    {
+      "name": "lightningcss-win32-x64-msvc",
+      "version": "1.33.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/lightningcss-win32-x64-msvc@1.33.0",
+      "license": "MPL-2.0",
+      "integrity": "sha512-OlEICDx/Xl0FqSp4bry8zFnCvGpig3Gl4gCquvYwHuqJKEC1+n9NgDniFvqHGmMv1ZkqDJrDqKKSykTDX+ehuA=="
+    },
+    {
+      "name": "lightningcss",
+      "version": "1.33.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/lightningcss@1.33.0",
+      "license": "MPL-2.0",
+      "integrity": "sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA=="
+    },
+    {
+      "name": "lucide-react",
+      "version": "1.31.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/lucide-react@1.31.0",
+      "license": "ISC",
+      "integrity": "sha512-G8u2eEtoHUnUa9f8lbvqDhCiORMnYLdUEo06EEG9MQvHQrInKcX3Pa2TH39MM5qyzRcWETxB0+aOwAPI1g1kEg=="
+    },
+    {
+      "name": "marked",
+      "version": "14.0.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/marked@14.0.0",
+      "license": "MIT",
+      "integrity": "sha512-uIj4+faQ+MgHgwUW1l2PsPglZLOLOT1uErt06dAPtx2kjteLAkbsd/0FiYg/MGS+i7ZKLb7w2WClxHkzOOuryQ=="
+    },
+    {
+      "name": "monaco-editor",
+      "version": "0.57.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/monaco-editor@0.57.0",
+      "license": "MIT",
+      "integrity": "sha512-5BkI9KGoqrNvBGUe15/QlZq3OooZ8WLg1AxTpaqHRCP3HNpzPPZKE2EDz8M7c+VRmCeUw1Brp4cx/PWm3kI/5A=="
+    },
+    {
+      "name": "nanoid",
+      "version": "3.3.20",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/nanoid@3.3.20",
+      "license": "MIT",
+      "integrity": "sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ=="
+    },
+    {
+      "name": "picocolors",
+      "version": "1.1.1",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/picocolors@1.1.1",
+      "license": "ISC",
+      "integrity": "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA=="
+    },
+    {
+      "name": "picomatch",
+      "version": "4.0.7",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/picomatch@4.0.7",
+      "license": "MIT",
+      "integrity": "sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA=="
+    },
+    {
+      "name": "postcss",
+      "version": "8.5.32",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/postcss@8.5.32",
+      "license": "MIT",
+      "integrity": "sha512-LJlKCCAUFKOuZxipUdYw1NzIITEsPcgyOG9LkvRJvuKj/bRzbuRY0ARXvL0pWGpsZvn8jku+LMep2eU0seHp8g=="
+    },
+    {
+      "name": "react-dom",
+      "version": "19.2.8",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/react-dom@19.2.8",
+      "license": "MIT",
+      "integrity": "sha512-rVprimfGBG3DR+Tq0IQG2DT5PxKth1WIGDmj5yPmlzr4YBe7uyE+Du4oVqTDXZSHGGGXRtTJEGSSePyQCMBglQ=="
+    },
+    {
+      "name": "react",
+      "version": "19.2.8",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/react@19.2.8",
+      "license": "MIT",
+      "integrity": "sha512-PWaYA1L/q9u2u7xYQi+Y3L3Yfnie7XyLeaJICV1MGD6LprsBxcAqGjYyr0eY3p+QdsA+x/Irkt4Qif8D63+Sbw=="
+    },
+    {
+      "name": "rolldown",
+      "version": "1.2.16",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/rolldown@1.2.16",
+      "license": "MIT",
+      "integrity": "sha512-bWvlMpFKiTfDKfnK7FC2MPgPeWCf/Kpwsq49ApdW+FQaBZb6O6dZ4MAPbPUjp7hYQrw/RobqCzn64BRrQecGHw=="
+    },
+    {
+      "name": "scheduler",
+      "version": "0.27.0",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/scheduler@0.27.0",
+      "license": "MIT",
+      "integrity": "sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q=="
+    },
+    {
+      "name": "source-map-js",
+      "version": "1.2.2",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/source-map-js@1.2.2",
+      "license": "BSD-3-Clause",
+      "integrity": "sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw=="
+    },
+    {
+      "name": "state-local",
+      "version": "1.0.7",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/state-local@1.0.7",
+      "license": "MIT",
+      "integrity": "sha512-HTEHMNieakEnoe33shBYcZ7NX83ACUjCu8c40iOGEZsngj9zRnkqS9j1pqQPXwobB0ZcVTk27REb7COQ0UR59w=="
+    },
+    {
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/tinyglobby@0.2.17",
+      "license": "MIT",
+      "integrity": "sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g=="
+    },
+    {
+      "name": "typescript",
+      "version": "6.0.3",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/typescript@6.0.3",
+      "license": "Apache-2.0",
+      "integrity": "sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw=="
+    },
+    {
+      "name": "vite",
+      "version": "8.3.6",
+      "ecosystem": "npm",
+      "purl": "pkg:npm/vite@8.3.6",
+      "license": "MIT",
+      "integrity": "sha512-UI7dK29NnS54Fk+mmo7o+jI6U8Fp7hDl+X5Q1k45WH+d4dSlbLVUETGQ+hfkNgvLQGyoElPj837nZyv4MBc0VA=="
+    },
+    {
+      "name": "Azure.Core",
+      "version": "1.50.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Azure.Core@1.50.0",
+      "source": "https://www.nuget.org/packages/Azure.Core/1.50.0"
+    },
+    {
+      "name": "Azure.Identity",
+      "version": "1.17.1",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Azure.Identity@1.17.1",
+      "source": "https://www.nuget.org/packages/Azure.Identity/1.17.1"
+    },
+    {
+      "name": "Azure.Storage.Blobs",
+      "version": "12.18.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Azure.Storage.Blobs@12.18.0",
+      "source": "https://www.nuget.org/packages/Azure.Storage.Blobs/12.18.0"
+    },
+    {
+      "name": "Azure.Storage.Common",
+      "version": "12.17.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Azure.Storage.Common@12.17.0",
+      "source": "https://www.nuget.org/packages/Azure.Storage.Common/12.17.0"
+    },
+    {
+      "name": "Microsoft.ApplicationInsights",
+      "version": "2.23.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.ApplicationInsights@2.23.0",
+      "source": "https://www.nuget.org/packages/Microsoft.ApplicationInsights/2.23.0"
+    },
+    {
+      "name": "Microsoft.Bcl.AsyncInterfaces",
+      "version": "8.0.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Bcl.AsyncInterfaces@8.0.0",
+      "source": "https://www.nuget.org/packages/Microsoft.Bcl.AsyncInterfaces/8.0.0"
+    },
+    {
+      "name": "Microsoft.Build.Framework",
+      "version": "15.9.20",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Build.Framework@15.9.20",
+      "source": "https://www.nuget.org/packages/Microsoft.Build.Framework/15.9.20"
+    },
+    {
+      "name": "Microsoft.Build.Utilities.Core",
+      "version": "15.9.20",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Build.Utilities.Core@15.9.20",
+      "source": "https://www.nuget.org/packages/Microsoft.Build.Utilities.Core/15.9.20"
+    },
+    {
+      "name": "Microsoft.Build",
+      "version": "15.9.20",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Build@15.9.20",
+      "source": "https://www.nuget.org/packages/Microsoft.Build/15.9.20"
+    },
+    {
+      "name": "Microsoft.CodeCoverage",
+      "version": "17.14.1",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.CodeCoverage@17.14.1",
+      "source": "https://www.nuget.org/packages/Microsoft.CodeCoverage/17.14.1"
+    },
+    {
+      "name": "Microsoft.Data.SqlClient.SNI.runtime",
+      "version": "6.0.2",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Data.SqlClient.SNI.runtime@6.0.2",
+      "source": "https://www.nuget.org/packages/Microsoft.Data.SqlClient.SNI.runtime/6.0.2"
+    },
+    {
+      "name": "Microsoft.Data.SqlClient",
+      "version": "6.1.5",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Data.SqlClient@6.1.5",
+      "source": "https://www.nuget.org/packages/Microsoft.Data.SqlClient/6.1.5"
+    },
+    {
+      "name": "Microsoft.Data.Sqlite.Core",
+      "version": "10.0.14",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.14",
+      "source": "https://www.nuget.org/packages/Microsoft.Data.Sqlite.Core/10.0.14"
+    },
+    {
+      "name": "Microsoft.Data.Sqlite",
+      "version": "10.0.14",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Data.Sqlite@10.0.14",
+      "source": "https://www.nuget.org/packages/Microsoft.Data.Sqlite/10.0.14"
+    },
+    {
+      "name": "Microsoft.Extensions.Caching.Abstractions",
+      "version": "9.0.11",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Extensions.Caching.Abstractions@9.0.11",
+      "source": "https://www.nuget.org/packages/Microsoft.Extensions.Caching.Abstractions/9.0.11"
+    },
+    {
+      "name": "Microsoft.Extensions.Caching.Memory",
+      "version": "9.0.11",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Extensions.Caching.Memory@9.0.11",
+      "source": "https://www.nuget.org/packages/Microsoft.Extensions.Caching.Memory/9.0.11"
+    },
+    {
+      "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "version": "10.0.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0",
+      "source": "https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection.Abstractions/10.0.0"
+    },
+    {
+      "name": "Microsoft.Extensions.FileProviders.Abstractions",
+      "version": "10.0.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Extensions.FileProviders.Abstractions@10.0.0",
+      "source": "https://www.nuget.org/packages/Microsoft.Extensions.FileProviders.Abstractions/10.0.0"
+    },
+    {
+      "name": "Microsoft.Extensions.FileProviders.Embedded",
+      "version": "10.0.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Extensions.FileProviders.Embedded@10.0.0",
+      "source": "https://www.nuget.org/packages/Microsoft.Extensions.FileProviders.Embedded/10.0.0"
+    },
+    {
+      "name": "Microsoft.Extensions.Logging.Abstractions",
+      "version": "10.0.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.0",
+      "source": "https://www.nuget.org/packages/Microsoft.Extensions.Logging.Abstractions/10.0.0"
+    },
+    {
+      "name": "Microsoft.Extensions.Options",
+      "version": "9.0.11",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Extensions.Options@9.0.11",
+      "source": "https://www.nuget.org/packages/Microsoft.Extensions.Options/9.0.11"
+    },
+    {
+      "name": "Microsoft.Extensions.Primitives",
+      "version": "10.0.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Extensions.Primitives@10.0.0",
+      "source": "https://www.nuget.org/packages/Microsoft.Extensions.Primitives/10.0.0"
+    },
+    {
+      "name": "Microsoft.Identity.Client.Extensions.Msal",
+      "version": "4.78.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Identity.Client.Extensions.Msal@4.78.0",
+      "source": "https://www.nuget.org/packages/Microsoft.Identity.Client.Extensions.Msal/4.78.0"
+    },
+    {
+      "name": "Microsoft.Identity.Client",
+      "version": "4.80.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Identity.Client@4.80.0",
+      "source": "https://www.nuget.org/packages/Microsoft.Identity.Client/4.80.0"
+    },
+    {
+      "name": "Microsoft.IdentityModel.Abstractions",
+      "version": "8.14.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.IdentityModel.Abstractions@8.14.0",
+      "source": "https://www.nuget.org/packages/Microsoft.IdentityModel.Abstractions/8.14.0"
+    },
+    {
+      "name": "Microsoft.IdentityModel.JsonWebTokens",
+      "version": "7.7.1",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.IdentityModel.JsonWebTokens@7.7.1",
+      "source": "https://www.nuget.org/packages/Microsoft.IdentityModel.JsonWebTokens/7.7.1"
+    },
+    {
+      "name": "Microsoft.IdentityModel.Logging",
+      "version": "7.7.1",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.IdentityModel.Logging@7.7.1",
+      "source": "https://www.nuget.org/packages/Microsoft.IdentityModel.Logging/7.7.1"
+    },
+    {
+      "name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+      "version": "7.7.1",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.IdentityModel.Protocols.OpenIdConnect@7.7.1",
+      "source": "https://www.nuget.org/packages/Microsoft.IdentityModel.Protocols.OpenIdConnect/7.7.1"
+    },
+    {
+      "name": "Microsoft.IdentityModel.Protocols",
+      "version": "7.7.1",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.IdentityModel.Protocols@7.7.1",
+      "source": "https://www.nuget.org/packages/Microsoft.IdentityModel.Protocols/7.7.1"
+    },
+    {
+      "name": "Microsoft.IdentityModel.Tokens",
+      "version": "7.7.1",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.IdentityModel.Tokens@7.7.1",
+      "source": "https://www.nuget.org/packages/Microsoft.IdentityModel.Tokens/7.7.1"
+    },
+    {
+      "name": "Microsoft.NET.ILLink.Tasks",
+      "version": "10.0.14",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.NET.ILLink.Tasks@10.0.14",
+      "source": "https://www.nuget.org/packages/Microsoft.NET.ILLink.Tasks/10.0.14"
+    },
+    {
+      "name": "Microsoft.NET.Test.Sdk",
+      "version": "17.14.1",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.NET.Test.Sdk@17.14.1",
+      "source": "https://www.nuget.org/packages/Microsoft.NET.Test.Sdk/17.14.1"
+    },
+    {
+      "name": "Microsoft.SqlServer.DacFx",
+      "version": "170.5.96",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.SqlServer.DacFx@170.5.96",
+      "source": "https://www.nuget.org/packages/Microsoft.SqlServer.DacFx/170.5.96"
+    },
+    {
+      "name": "Microsoft.SqlServer.Server",
+      "version": "1.0.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.SqlServer.Server@1.0.0",
+      "source": "https://www.nuget.org/packages/Microsoft.SqlServer.Server/1.0.0"
+    },
+    {
+      "name": "Microsoft.SqlServer.TransactSql.ScriptDom",
+      "version": "180.117.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.SqlServer.TransactSql.ScriptDom@180.117.0",
+      "source": "https://www.nuget.org/packages/Microsoft.SqlServer.TransactSql.ScriptDom/180.117.0"
+    },
+    {
+      "name": "Microsoft.SqlServer.Types",
+      "version": "170.1000.7",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.SqlServer.Types@170.1000.7",
+      "source": "https://www.nuget.org/packages/Microsoft.SqlServer.Types/170.1000.7"
+    },
+    {
+      "name": "Microsoft.TestPlatform.ObjectModel",
+      "version": "17.14.1",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.TestPlatform.ObjectModel@17.14.1",
+      "source": "https://www.nuget.org/packages/Microsoft.TestPlatform.ObjectModel/17.14.1"
+    },
+    {
+      "name": "Microsoft.TestPlatform.TestHost",
+      "version": "17.14.1",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.TestPlatform.TestHost@17.14.1",
+      "source": "https://www.nuget.org/packages/Microsoft.TestPlatform.TestHost/17.14.1"
+    },
+    {
+      "name": "Microsoft.Web.WebView2",
+      "version": "1.0.3065.39",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Microsoft.Web.WebView2@1.0.3065.39",
+      "source": "https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.3065.39"
+    },
+    {
+      "name": "MySqlCdc",
+      "version": "4.0.1",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/MySqlCdc@4.0.1",
+      "source": "https://www.nuget.org/packages/MySqlCdc/4.0.1"
+    },
+    {
+      "name": "MySqlConnector",
+      "version": "2.6.2",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/MySqlConnector@2.6.2",
+      "source": "https://www.nuget.org/packages/MySqlConnector/2.6.2"
+    },
+    {
+      "name": "Newtonsoft.Json",
+      "version": "13.0.3",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Newtonsoft.Json@13.0.3",
+      "source": "https://www.nuget.org/packages/Newtonsoft.Json/13.0.3"
+    },
+    {
+      "name": "Npgsql",
+      "version": "10.0.3",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/Npgsql@10.0.3",
+      "source": "https://www.nuget.org/packages/Npgsql/10.0.3"
+    },
+    {
+      "name": "SQLite",
+      "version": "3.53.4",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/SQLite@3.53.4",
+      "source": "https://www.nuget.org/packages/SQLite/3.53.4"
+    },
+    {
+      "name": "SQLitePCLRaw.bundle_e_sqlite3",
+      "version": "3.0.5",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@3.0.5",
+      "source": "https://www.nuget.org/packages/SQLitePCLRaw.bundle_e_sqlite3/3.0.5"
+    },
+    {
+      "name": "SQLitePCLRaw.config.e_sqlite3",
+      "version": "3.0.5",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/SQLitePCLRaw.config.e_sqlite3@3.0.5",
+      "source": "https://www.nuget.org/packages/SQLitePCLRaw.config.e_sqlite3/3.0.5"
+    },
+    {
+      "name": "SQLitePCLRaw.core",
+      "version": "3.0.5",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/SQLitePCLRaw.core@3.0.5",
+      "source": "https://www.nuget.org/packages/SQLitePCLRaw.core/3.0.5"
+    },
+    {
+      "name": "SQLitePCLRaw.provider.e_sqlite3",
+      "version": "3.0.5",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@3.0.5",
+      "source": "https://www.nuget.org/packages/SQLitePCLRaw.provider.e_sqlite3/3.0.5"
+    },
+    {
+      "name": "System.ClientModel",
+      "version": "1.8.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/System.ClientModel@1.8.0",
+      "source": "https://www.nuget.org/packages/System.ClientModel/1.8.0"
+    },
+    {
+      "name": "System.ComponentModel.Composition",
+      "version": "8.0.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/System.ComponentModel.Composition@8.0.0",
+      "source": "https://www.nuget.org/packages/System.ComponentModel.Composition/8.0.0"
+    },
+    {
+      "name": "System.Configuration.ConfigurationManager",
+      "version": "9.0.11",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/System.Configuration.ConfigurationManager@9.0.11",
+      "source": "https://www.nuget.org/packages/System.Configuration.ConfigurationManager/9.0.11"
+    },
+    {
+      "name": "System.Diagnostics.EventLog",
+      "version": "9.0.11",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/System.Diagnostics.EventLog@9.0.11",
+      "source": "https://www.nuget.org/packages/System.Diagnostics.EventLog/9.0.11"
+    },
+    {
+      "name": "System.IO.Hashing",
+      "version": "6.0.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/System.IO.Hashing@6.0.0",
+      "source": "https://www.nuget.org/packages/System.IO.Hashing/6.0.0"
+    },
+    {
+      "name": "System.IO.Packaging",
+      "version": "8.0.1",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/System.IO.Packaging@8.0.1",
+      "source": "https://www.nuget.org/packages/System.IO.Packaging/8.0.1"
+    },
+    {
+      "name": "System.IdentityModel.Tokens.Jwt",
+      "version": "7.7.1",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/System.IdentityModel.Tokens.Jwt@7.7.1",
+      "source": "https://www.nuget.org/packages/System.IdentityModel.Tokens.Jwt/7.7.1"
+    },
+    {
+      "name": "System.Memory.Data",
+      "version": "8.0.1",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/System.Memory.Data@8.0.1",
+      "source": "https://www.nuget.org/packages/System.Memory.Data/8.0.1"
+    },
+    {
+      "name": "System.Runtime.Caching",
+      "version": "8.0.1",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/System.Runtime.Caching@8.0.1",
+      "source": "https://www.nuget.org/packages/System.Runtime.Caching/8.0.1"
+    },
+    {
+      "name": "System.Security.Cryptography.Pkcs",
+      "version": "10.0.14",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/System.Security.Cryptography.Pkcs@10.0.14",
+      "source": "https://www.nuget.org/packages/System.Security.Cryptography.Pkcs/10.0.14"
+    },
+    {
+      "name": "System.Security.Cryptography.ProtectedData",
+      "version": "9.0.11",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/System.Security.Cryptography.ProtectedData@9.0.11",
+      "source": "https://www.nuget.org/packages/System.Security.Cryptography.ProtectedData/9.0.11"
+    },
+    {
+      "name": "System.Security.Permissions",
+      "version": "8.0.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/System.Security.Permissions@8.0.0",
+      "source": "https://www.nuget.org/packages/System.Security.Permissions/8.0.0"
+    },
+    {
+      "name": "System.Windows.Extensions",
+      "version": "8.0.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/System.Windows.Extensions@8.0.0",
+      "source": "https://www.nuget.org/packages/System.Windows.Extensions/8.0.0"
+    },
+    {
+      "name": "coverlet.collector",
+      "version": "6.0.4",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/coverlet.collector@6.0.4",
+      "source": "https://www.nuget.org/packages/coverlet.collector/6.0.4"
+    },
+    {
+      "name": "xunit.abstractions",
+      "version": "2.0.3",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/xunit.abstractions@2.0.3",
+      "source": "https://www.nuget.org/packages/xunit.abstractions/2.0.3"
+    },
+    {
+      "name": "xunit.analyzers",
+      "version": "1.18.0",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/xunit.analyzers@1.18.0",
+      "source": "https://www.nuget.org/packages/xunit.analyzers/1.18.0"
+    },
+    {
+      "name": "xunit.assert",
+      "version": "2.9.3",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/xunit.assert@2.9.3",
+      "source": "https://www.nuget.org/packages/xunit.assert/2.9.3"
+    },
+    {
+      "name": "xunit.core",
+      "version": "2.9.3",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/xunit.core@2.9.3",
+      "source": "https://www.nuget.org/packages/xunit.core/2.9.3"
+    },
+    {
+      "name": "xunit.extensibility.core",
+      "version": "2.9.3",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/xunit.extensibility.core@2.9.3",
+      "source": "https://www.nuget.org/packages/xunit.extensibility.core/2.9.3"
+    },
+    {
+      "name": "xunit.extensibility.execution",
+      "version": "2.9.3",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/xunit.extensibility.execution@2.9.3",
+      "source": "https://www.nuget.org/packages/xunit.extensibility.execution/2.9.3"
+    },
+    {
+      "name": "xunit.runner.visualstudio",
+      "version": "3.1.4",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/xunit.runner.visualstudio@3.1.4",
+      "source": "https://www.nuget.org/packages/xunit.runner.visualstudio/3.1.4"
+    },
+    {
+      "name": "xunit",
+      "version": "2.9.3",
+      "ecosystem": "nuget",
+      "purl": "pkg:nuget/xunit@2.9.3",
+      "source": "https://www.nuget.org/packages/xunit/2.9.3"
+    }
+  ]
+}

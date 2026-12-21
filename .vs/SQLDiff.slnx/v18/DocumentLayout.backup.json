@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KoSa598\\OneDrive - HP Inc\\Projects\\MyProjects\\SQLDiff\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{642926AA-6B99-0844-F2F5-059F161B4DF2}|SQLDiff.Api\\SQLDiff.Api.csproj|c:\\users\\kosa598\\onedrive - hp inc\\projects\\myprojects\\sqldiff\\sqldiff.api\\services\\schemacomparer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{642926AA-6B99-0844-F2F5-059F161B4DF2}|SQLDiff.Api\\SQLDiff.Api.csproj|solutionrelative:sqldiff.api\\services\\schemacomparer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{642926AA-6B99-0844-F2F5-059F161B4DF2}|SQLDiff.Api\\SQLDiff.Api.csproj|c:\\users\\kosa598\\onedrive - hp inc\\projects\\myprojects\\sqldiff\\sqldiff.api\\controllers\\diffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{642926AA-6B99-0844-F2F5-059F161B4DF2}|SQLDiff.Api\\SQLDiff.Api.csproj|solutionrelative:sqldiff.api\\controllers\\diffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{642926AA-6B99-0844-F2F5-059F161B4DF2}|SQLDiff.Api\\SQLDiff.Api.csproj|c:\\users\\kosa598\\onedrive - hp inc\\projects\\myprojects\\sqldiff\\sqldiff.api\\services\\schemareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{642926AA-6B99-0844-F2F5-059F161B4DF2}|SQLDiff.Api\\SQLDiff.Api.csproj|solutionrelative:sqldiff.api\\services\\schemareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{642926AA-6B99-0844-F2F5-059F161B4DF2}|SQLDiff.Api\\SQLDiff.Api.csproj|c:\\users\\kosa598\\onedrive - hp inc\\projects\\myprojects\\sqldiff\\sqldiff.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{642926AA-6B99-0844-F2F5-059F161B4DF2}|SQLDiff.Api\\SQLDiff.Api.csproj|solutionrelative:sqldiff.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SchemaComparer.cs",
+              "DocumentMoniker": "C:\\Users\\KoSa598\\OneDrive - HP Inc\\Projects\\MyProjects\\SQLDiff\\SQLDiff.Api\\Services\\SchemaComparer.cs",
+              "RelativeDocumentMoniker": "SQLDiff.Api\\Services\\SchemaComparer.cs",
+              "ToolTip": "C:\\Users\\KoSa598\\OneDrive - HP Inc\\Projects\\MyProjects\\SQLDiff\\SQLDiff.Api\\Services\\SchemaComparer.cs",
+              "RelativeToolTip": "SQLDiff.Api\\Services\\SchemaComparer.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T09:05:18.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SchemaReader.cs",
+              "DocumentMoniker": "C:\\Users\\KoSa598\\OneDrive - HP Inc\\Projects\\MyProjects\\SQLDiff\\SQLDiff.Api\\Services\\SchemaReader.cs",
+              "RelativeDocumentMoniker": "SQLDiff.Api\\Services\\SchemaReader.cs",
+              "ToolTip": "C:\\Users\\KoSa598\\OneDrive - HP Inc\\Projects\\MyProjects\\SQLDiff\\SQLDiff.Api\\Services\\SchemaReader.cs",
+              "RelativeToolTip": "SQLDiff.Api\\Services\\SchemaReader.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T09:03:22.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DiffController.cs",
+              "DocumentMoniker": "C:\\Users\\KoSa598\\OneDrive - HP Inc\\Projects\\MyProjects\\SQLDiff\\SQLDiff.Api\\Controllers\\DiffController.cs",
+              "RelativeDocumentMoniker": "SQLDiff.Api\\Controllers\\DiffController.cs",
+              "ToolTip": "C:\\Users\\KoSa598\\OneDrive - HP Inc\\Projects\\MyProjects\\SQLDiff\\SQLDiff.Api\\Controllers\\DiffController.cs",
+              "RelativeToolTip": "SQLDiff.Api\\Controllers\\DiffController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwCEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T09:02:40.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\KoSa598\\OneDrive - HP Inc\\Projects\\MyProjects\\SQLDiff\\SQLDiff.Api\\Program.cs",
+              "RelativeDocumentMoniker": "SQLDiff.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\KoSa598\\OneDrive - HP Inc\\Projects\\MyProjects\\SQLDiff\\SQLDiff.Api\\Program.cs",
+              "RelativeToolTip": "SQLDiff.Api\\Program.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T09:02:20.564Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "Version": "2.1.0-alpha.1",
+  "Executable": "C:\\Users\\KoSa598\\OneDrive - HP Inc\\Projects\\MyProjects\\SQLDiff\\SQLDiff.Desktop\\publish-diagram-fix\\SQLDiff.Desktop.exe",
+  "DistributionEntries": 1,
+  "Bytes": 95862220,
+  "Sha256": "7D72FF5433CFF2FD0F46C972ABDF4B3C34DA0DFEEC12074BFC5EA99BD130C5CB",
+  "BundleSelfTest": true,
+  "Report": "C:\\Users\\KoSa598\\OneDrive - HP Inc\\Projects\\MyProjects\\SQLDiff\\SQLDiff.Desktop\\.implementation\\verification\\bundle-diagram-reader-fix.json"
+}

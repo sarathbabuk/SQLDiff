@@ -1,0 +1,790 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="885d7918-c3e1-4bce-8729-43ec351414a9" name="KoSa598@HP-5CG4484Q9K 2026-11-06 14:59:02" runUser="AUTH\KoSa598" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-06T14:59:02.6212247+05:30" queuing="2026-11-06T14:59:02.6212255+05:30" start="2026-11-06T14:59:01.2113457+05:30" finish="2026-11-06T14:59:06.0367428+05:30" />
+  <TestSettings name="default" id="69dfa988-15e9-4dd7-80bd-2280274046fb">
+    <Deployment runDeploymentRoot="KoSa598_HP-5CG4484Q9K_2026-11-06_14_59_02" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="37a2cb6d-8be1-4df4-a227-5fdd7014690e" testId="ff2e7e97-6c1c-fe8c-e882-a2e1aa2f5a6c" testName="SQLDiff.Tests.SchemaDiagramTests.InconsistentRelationshipMetadataDoesNotProduceMisleadingEdges" computerName="HP-5CG4484Q9K" duration="00:00:00.0140616" startTime="2026-11-06T14:59:02.6610326+05:30" endTime="2026-11-06T14:59:02.6618718+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="37a2cb6d-8be1-4df4-a227-5fdd7014690e" />
+    <UnitTestResult executionId="d0c20ab1-cc3e-46d5-8ee2-b1dc8ad68853" testId="e52cea05-a816-601e-22eb-854653d11559" testName="SQLDiff.Tests.ProviderCatalogIntegrationTests.DiagramUsesVisibleMetadataWithoutRequiringDatabaseWidePrivilegesOrReadingRows" computerName="HP-5CG4484Q9K" duration="00:00:00.0010000" startTime="2026-11-06T14:59:02.5618112+05:30" endTime="2026-11-06T14:59:02.5633770+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d0c20ab1-cc3e-46d5-8ee2-b1dc8ad68853">
+      <Output>
+        <ErrorInfo>
+          <Message>Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="a92c1604-d790-494b-9c54-0f4ff3519b11" testId="3face80d-c702-7e34-471c-458e44df8188" testName="SQLDiff.Tests.SchemaDiagramTests.DiagramErrorsDistinguishTlsConfigurationTimeoutAndQueryStages" computerName="HP-5CG4484Q9K" duration="00:00:00.0012374" startTime="2026-11-06T14:59:02.6621770+05:30" endTime="2026-11-06T14:59:02.6631796+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a92c1604-d790-494b-9c54-0f4ff3519b11" />
+    <UnitTestResult executionId="49b5c7aa-61e1-4746-962d-6eae84a60795" testId="8086b334-8e9d-0933-2fc7-b860812e29b4" testName="SQLDiff.Tests.ExternalProviderIntegrationTests.OfflineMigrationResumesAndValidatesOrRejectsTargetTampering" computerName="HP-5CG4484Q9K" duration="00:00:00.0010000" startTime="2026-11-06T14:59:02.5940269+05:30" endTime="2026-11-06T14:59:02.5941863+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="49b5c7aa-61e1-4746-962d-6eae84a60795">
+      <Output>
+        <ErrorInfo>
+          <Message>Provide dedicated SQL Server and MySQL test connections for cross-engine qualification.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="04ce6444-f060-4afc-8ada-2c9251f17ec2" testId="09c95cb3-6f84-29f7-4502-552713120ed2" testName="SQLDiff.Tests.ProviderAndMigrationTests.DatabaseCodeRequiresManualConversionAcknowledgment" computerName="HP-5CG4484Q9K" duration="00:00:00.0024931" startTime="2026-11-06T14:59:05.8767754+05:30" endTime="2026-11-06T14:59:05.8789034+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="04ce6444-f060-4afc-8ada-2c9251f17ec2" />
+    <UnitTestResult executionId="dcc425e3-b189-45d9-ac76-2bc45a1cc151" testId="20c8c8db-abd9-2d5e-e2d1-f7441a2876c2" testName="SQLDiff.Tests.EnterpriseSecurityTests.InvalidSqlFailsBeforeExecution" computerName="HP-5CG4484Q9K" duration="00:00:00.0030076" startTime="2026-11-06T14:59:02.8817833+05:30" endTime="2026-11-06T14:59:02.8849593+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dcc425e3-b189-45d9-ac76-2bc45a1cc151" />
+    <UnitTestResult executionId="855630f0-5f3e-4202-8485-a51ca5fc20e1" testId="de135923-eb4c-7321-7cae-bca4fb581641" testName="SQLDiff.Tests.SqlDeploymentIntegrationTests.DacFxDeploysRichSchemaAndPreservesUnselectedTableAndData" computerName="HP-5CG4484Q9K" duration="00:00:00.0010000" startTime="2026-11-06T14:59:02.5934377+05:30" endTime="2026-11-06T14:59:02.5935253+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="855630f0-5f3e-4202-8485-a51ca5fc20e1">
+      <Output>
+        <ErrorInfo>
+          <Message>Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="a8d9b106-c0af-4334-be54-981fda3fdbac" testId="2decbd1c-d387-07fb-34e1-4345b0b539af" testName="SQLDiff.Tests.ProviderAndMigrationTests.MySqlUnsignedBigintMapsWithoutOverflow" computerName="HP-5CG4484Q9K" duration="00:00:00.0001204" startTime="2026-11-06T14:59:02.8580451+05:30" endTime="2026-11-06T14:59:02.8581018+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a8d9b106-c0af-4334-be54-981fda3fdbac" />
+    <UnitTestResult executionId="1142b712-6026-479c-8f68-0943fa3bc18f" testId="a5fe0c20-7ce7-c2bd-b39a-fd81cfe091c9" testName="SQLDiff.Tests.EnterpriseSecurityTests.SecureConnectionsAreTheDefault" computerName="HP-5CG4484Q9K" duration="00:00:00.0079626" startTime="2026-11-06T14:59:02.5618247+05:30" endTime="2026-11-06T14:59:02.6028503+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1142b712-6026-479c-8f68-0943fa3bc18f" />
+    <UnitTestResult executionId="d103081a-1f13-478b-992b-cd76937214e1" testId="8804d220-47d8-b9f0-c9f4-ac370a23ad47" testName="SQLDiff.Tests.ProviderAndMigrationTests.PlanHashBindsMappingsButDoesNotPublishAPasswordHashOracle" computerName="HP-5CG4484Q9K" duration="00:00:00.0201822" startTime="2026-11-06T14:59:02.8598636+05:30" endTime="2026-11-06T14:59:02.8798688+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d103081a-1f13-478b-992b-cd76937214e1" />
+    <UnitTestResult executionId="365e057e-2c97-411d-9f8b-5f2299aa56d1" testId="7060140f-acb0-cccf-941f-173a8cc8e8a6" testName="SQLDiff.Tests.ProviderAndMigrationTests.AFailedOrStaleCopyBatchCannotAdvanceDataOrCheckpoint" computerName="HP-5CG4484Q9K" duration="00:00:00.0177172" startTime="2026-11-06T14:59:05.8834827+05:30" endTime="2026-11-06T14:59:05.8989501+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="365e057e-2c97-411d-9f8b-5f2299aa56d1" />
+    <UnitTestResult executionId="6086609f-23ff-49d3-b686-e7a46392be98" testId="68f859c5-57e0-a6ff-ef63-fbadb9a28576" testName="SQLDiff.Tests.ComparisonAccuracyTests.MeaningfulTextIsPreserved(source: &quot;SELECT 1 &gt;= 2&quot;, target: &quot;SELECT 1 &gt; = 2&quot;)" computerName="HP-5CG4484Q9K" duration="00:00:00.0002790" startTime="2026-11-06T14:59:02.6140643+05:30" endTime="2026-11-06T14:59:02.6142224+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6086609f-23ff-49d3-b686-e7a46392be98" />
+    <UnitTestResult executionId="fd83bcd7-2bf1-4236-b76f-3827dfec7f8a" testId="b06884ab-094c-2a11-1c1e-f6896cf7f2be" testName="SQLDiff.Tests.ProviderAndMigrationTests.MySqlTlsVerifiesIdentityByDefault(provider: &quot;MariaDb&quot;)" computerName="HP-5CG4484Q9K" duration="00:00:00.0005040" startTime="2026-11-06T14:59:02.6268939+05:30" endTime="2026-11-06T14:59:02.6273987+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fd83bcd7-2bf1-4236-b76f-3827dfec7f8a" />
+    <UnitTestResult executionId="7b100600-a161-43dc-9b22-c03b6001babe" testId="146db437-6b09-3d70-0c4a-0d81eae3488c" testName="SQLDiff.Tests.ProviderAndMigrationTests.DecimalOverflowAndGeneratedExpressionsAreRejected" computerName="HP-5CG4484Q9K" duration="00:00:00.0011261" startTime="2026-11-06T14:59:05.8756386+05:30" endTime="2026-11-06T14:59:05.8763592+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7b100600-a161-43dc-9b22-c03b6001babe" />
+    <UnitTestResult executionId="f1360f6d-2a7e-4c56-81e3-e5492229c268" testId="890ee5d1-09f9-0437-a2ba-a2aac9790ffd" testName="SQLDiff.Tests.SchemaDiagramTests.DiagramErrorsIdentifyAuthenticationWithoutEchoingDriverMessages" computerName="HP-5CG4484Q9K" duration="00:00:00.0111175" startTime="2026-11-06T14:59:02.6166059+05:30" endTime="2026-11-06T14:59:02.6287615+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f1360f6d-2a7e-4c56-81e3-e5492229c268" />
+    <UnitTestResult executionId="41cfa099-8cb1-4dcb-8c71-9b3cfd58ebc1" testId="66c690a4-f805-4597-c2a0-8d13ce07b181" testName="SQLDiff.Tests.ProviderAndMigrationTests.CanonicalHashDistinguishesNullEmptyAndFieldBoundaries" computerName="HP-5CG4484Q9K" duration="00:00:00.0003675" startTime="2026-11-06T14:59:05.8808010+05:30" endTime="2026-11-06T14:59:05.8809589+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="41cfa099-8cb1-4dcb-8c71-9b3cfd58ebc1" />
+    <UnitTestResult executionId="e923cd75-1056-4f95-9353-90b169f4ec92" testId="4b482706-ae85-1f08-65d7-6699afd6c485" testName="SQLDiff.Tests.ProviderAndMigrationTests.ApprovalRequiresPauseExclusiveTargetAndExactHash" computerName="HP-5CG4484Q9K" duration="00:00:00.0011245" startTime="2026-11-06T14:59:02.8802576+05:30" endTime="2026-11-06T14:59:02.8812373+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e923cd75-1056-4f95-9353-90b169f4ec92" />
+    <UnitTestResult executionId="6cb12f3d-7cdc-4997-85a3-191c493606c1" testId="249fb174-60d2-73f2-9699-9c48587953d3" testName="SQLDiff.Tests.ProviderAndMigrationTests.MySqlComparisonUsesLogicalTableNamesAcrossDatabases" computerName="HP-5CG4484Q9K" duration="00:00:00.0197126" startTime="2026-11-06T14:59:05.6740119+05:30" endTime="2026-11-06T14:59:05.6927743+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6cb12f3d-7cdc-4997-85a3-191c493606c1" />
+    <UnitTestResult executionId="edc2feb5-efb9-4851-b71b-284e1c8802ee" testId="8b39467c-4953-517f-0dc0-c579534966e8" testName="SQLDiff.Tests.ProfileServiceTests.PasswordIsNotStoredWithoutOptIn" computerName="HP-5CG4484Q9K" duration="00:00:00.0142525" startTime="2026-11-06T14:59:02.8331558+05:30" endTime="2026-11-06T14:59:02.8473470+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="edc2feb5-efb9-4851-b71b-284e1c8802ee" />
+    <UnitTestResult executionId="502bb433-1c2a-441c-9ed9-068712a2a12d" testId="31b963d4-b428-6f4c-d3a0-1c37315a3bf5" testName="SQLDiff.Tests.ProviderAndMigrationTests.ConstantDefaultsAreTranslatedButFunctionsAreBlocked" computerName="HP-5CG4484Q9K" duration="00:00:00.0153693" startTime="2026-11-06T14:59:02.5629130+05:30" endTime="2026-11-06T14:59:02.6093755+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="502bb433-1c2a-441c-9ed9-068712a2a12d" />
+    <UnitTestResult executionId="80370e8a-7c5c-4a11-87fc-3e7eb94f03b6" testId="220132e9-6273-2c41-4ac3-318ab83eb8e7" testName="SQLDiff.Tests.ProviderAndMigrationTests.InvalidUnicodeCannotBeSilentlyReplaced" computerName="HP-5CG4484Q9K" duration="00:00:00.0051294" startTime="2026-11-06T14:59:02.8814171+05:30" endTime="2026-11-06T14:59:02.8868037+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="80370e8a-7c5c-4a11-87fc-3e7eb94f03b6" />
+    <UnitTestResult executionId="e6f668ea-616c-4d5d-b1a9-e19dc19640bb" testId="a04b133b-274e-fb2e-51a1-04456e150b02" testName="SQLDiff.Tests.ExternalProviderIntegrationTests.PostgreSqlDiagramPreservesCompositeForeignKeyPairs" computerName="HP-5CG4484Q9K" duration="00:00:00.0010000" startTime="2026-11-06T14:59:02.5953655+05:30" endTime="2026-11-06T14:59:02.5954243+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e6f668ea-616c-4d5d-b1a9-e19dc19640bb">
+      <Output>
+        <ErrorInfo>
+          <Message>Set SQLDIFF_TEST_POSTGRESQL to JSON test connection config or SQLDIFF_TEST_POSTGRESQL_PROFILE to a saved profile name/ID. Tests create/drop disposable databases only.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="762fabc6-486b-4319-8272-1a781cfd27b1" testId="259d1e6d-5206-4288-a2cf-7d5e907eb809" testName="SQLDiff.Tests.ProviderAndMigrationTests.CaseCollidingTargetNamesBlockMigration" computerName="HP-5CG4484Q9K" duration="00:00:00.0003891" startTime="2026-11-06T14:59:02.7397824+05:30" endTime="2026-11-06T14:59:02.7401225+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="762fabc6-486b-4319-8272-1a781cfd27b1" />
+    <UnitTestResult executionId="8cd20749-854e-40c6-ac8e-31c792f58024" testId="74e70504-af36-38f3-028e-0a8ce690488e" testName="SQLDiff.Tests.ProfileServiceTests.SaveProfile_Persists_And_Loads_Accurately" computerName="HP-5CG4484Q9K" duration="00:00:00.1642074" startTime="2026-11-06T14:59:02.5618412+05:30" endTime="2026-11-06T14:59:02.7000287+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8cd20749-854e-40c6-ac8e-31c792f58024" />
+    <UnitTestResult executionId="af8c958b-9b70-4def-9f3d-48a3dcf2a3de" testId="785cf4d9-c203-63ee-fdc1-97e92390c00c" testName="SQLDiff.Tests.ProfileServiceTests.ConnectionConfig_ToConnectionString_Uses_Configured_ConnectionTimeout" computerName="HP-5CG4484Q9K" duration="00:00:00.0850362" startTime="2026-11-06T14:59:02.8475173+05:30" endTime="2026-11-06T14:59:02.9324735+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="af8c958b-9b70-4def-9f3d-48a3dcf2a3de" />
+    <UnitTestResult executionId="b258ed5e-9321-450b-8610-7fadf8f06531" testId="1267f1b2-7e97-231a-ce5c-3a772fa40a7d" testName="SQLDiff.Tests.ProviderAndMigrationTests.ProtectedJournalPersistsAcrossInstancesAndRejectsTampering" computerName="HP-5CG4484Q9K" duration="00:00:00.1820503" startTime="2026-11-06T14:59:05.6932065+05:30" endTime="2026-11-06T14:59:05.8751194+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b258ed5e-9321-450b-8610-7fadf8f06531" />
+    <UnitTestResult executionId="905b00fe-9f21-4c12-856f-2fcd0a190c3f" testId="89283af8-5fe5-3ec1-a40c-b88e86a2722c" testName="SQLDiff.Tests.ProfileServiceTests.LegacyPlaintextPasswordsAreMigratedOnRead" computerName="HP-5CG4484Q9K" duration="00:00:00.0180385" startTime="2026-11-06T14:59:02.7002096+05:30" endTime="2026-11-06T14:59:02.7176476+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="905b00fe-9f21-4c12-856f-2fcd0a190c3f" />
+    <UnitTestResult executionId="d10be8ef-4458-4994-ba59-e51fd0ce141c" testId="51cd6894-34a8-eb22-b2a9-e60f96955c73" testName="SQLDiff.Tests.PreflightTests.ForeignKeyChecksOrphansAndQuotesNames" computerName="HP-5CG4484Q9K" duration="00:00:00.0044441" startTime="2026-11-06T14:59:02.6416979+05:30" endTime="2026-11-06T14:59:02.6459498+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d10be8ef-4458-4994-ba59-e51fd0ce141c" />
+    <UnitTestResult executionId="5061be16-61ae-4e7d-98f3-c1e2b645d8c8" testId="d1fcffe8-8aed-bff9-2e94-4f4eea7d2841" testName="SQLDiff.Tests.ProfileServiceTests.AddRecent_Deduplicates_And_Keeps_Most_Recent_First" computerName="HP-5CG4484Q9K" duration="00:00:00.0292513" startTime="2026-11-06T14:59:02.7784091+05:30" endTime="2026-11-06T14:59:02.8067057+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5061be16-61ae-4e7d-98f3-c1e2b645d8c8" />
+    <UnitTestResult executionId="73732603-eb95-4b2a-9162-d653be9d4236" testId="389d6314-467e-9945-0c40-de9fe02c63b9" testName="SQLDiff.Tests.SchemaComparisonAndRiskTests.ColumnAdd_Contains_NotExists_Condition" computerName="HP-5CG4484Q9K" duration="00:00:00.0008614" startTime="2026-11-06T14:59:02.6671512+05:30" endTime="2026-11-06T14:59:02.6673654+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="73732603-eb95-4b2a-9162-d653be9d4236" />
+    <UnitTestResult executionId="bf4dd9bb-e95d-4d63-9046-63091cd501fb" testId="0880faac-e677-daab-a665-b7617e639d99" testName="SQLDiff.Tests.ExternalProviderIntegrationTests.MySqlCreatesAndVerifiesAnApprovedTable" computerName="HP-5CG4484Q9K" duration="00:00:00.0010000" startTime="2026-11-06T14:59:02.5618606+05:30" endTime="2026-11-06T14:59:02.5693117+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bf4dd9bb-e95d-4d63-9046-63091cd501fb">
+      <Output>
+        <ErrorInfo>
+          <Message>Set SQLDIFF_TEST_MYSQL to JSON test connection config or SQLDIFF_TEST_MYSQL_PROFILE to a saved profile name/ID. Tests create/drop disposable databases only.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="f5dc2e79-02bf-4f94-ae6f-a9b533c50c64" testId="833ef185-0b87-85f8-3e96-73b234374861" testName="SQLDiff.Tests.ComparisonAccuracyTests.DefaultOnlyChangeGeneratesForwardAndInverseConstraintChanges" computerName="HP-5CG4484Q9K" duration="00:00:00.0890567" startTime="2026-11-06T14:59:02.6159917+05:30" endTime="2026-11-06T14:59:02.6417814+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f5dc2e79-02bf-4f94-ae6f-a9b533c50c64" />
+    <UnitTestResult executionId="88592365-9ad0-4141-aa56-f09fe6feac23" testId="8ce0883f-49ae-c541-386d-3f88287f8324" testName="SQLDiff.Tests.ProviderAndMigrationTests.AmbiguousTemporalSemanticsAreRejected" computerName="HP-5CG4484Q9K" duration="00:00:00.0005081" startTime="2026-11-06T14:59:02.8575651+05:30" endTime="2026-11-06T14:59:02.8577074+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="88592365-9ad0-4141-aa56-f09fe6feac23" />
+    <UnitTestResult executionId="083a7199-1894-4ddc-aa9a-79e00e80af8e" testId="62bf49e4-45d5-3800-935a-e29c9dfb8a1f" testName="SQLDiff.Tests.PreflightTests.EmptyChecksAllowExecution" computerName="HP-5CG4484Q9K" duration="00:00:00.0013871" startTime="2026-11-06T14:59:02.6348617+05:30" endTime="2026-11-06T14:59:02.6359405+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="083a7199-1894-4ddc-aa9a-79e00e80af8e" />
+    <UnitTestResult executionId="dbc2bc80-e16e-4309-ac54-0c7b3fdad21e" testId="f1587b0f-da8d-d3cc-d735-a07e03221a1c" testName="SQLDiff.Tests.ComparisonAccuracyTests.CreateOrAlterIsNotDuplicated" computerName="HP-5CG4484Q9K" duration="00:00:00.0175400" startTime="2026-11-06T14:59:02.6439210+05:30" endTime="2026-11-06T14:59:02.6613316+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dbc2bc80-e16e-4309-ac54-0c7b3fdad21e" />
+    <UnitTestResult executionId="4e4db69d-cd2a-4229-b732-41942567d834" testId="8d59f2a9-8803-4444-14ca-35a5f6a03187" testName="SQLDiff.Tests.SchemaDiagramTests.IdentifierPunctuationAndMultipleSchemasCannotCollide" computerName="HP-5CG4484Q9K" duration="00:00:00.0008436" startTime="2026-11-06T14:59:02.6788202+05:30" endTime="2026-11-06T14:59:02.6790857+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4e4db69d-cd2a-4229-b732-41942567d834" />
+    <UnitTestResult executionId="306685b5-2bf9-432d-bac1-b6f4f39bde45" testId="49704e12-68d3-2df0-f243-9c8cf7129e45" testName="SQLDiff.Tests.SchemaDiagramTests.CompositeRelationshipsPreserveColumnPairsAndKeyFlags" computerName="HP-5CG4484Q9K" duration="00:00:00.0200711" startTime="2026-11-06T14:59:02.6289868+05:30" endTime="2026-11-06T14:59:02.6607739+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="306685b5-2bf9-432d-bac1-b6f4f39bde45" />
+    <UnitTestResult executionId="5525c47e-4590-4e16-a4a1-f4ea364dc32d" testId="ef2b249c-c40e-1521-c864-9fee7a27fb41" testName="SQLDiff.Tests.ProviderAndMigrationTests.MissingPrimaryKeyBlocksResumableMigration" computerName="HP-5CG4484Q9K" duration="00:00:00.0003919" startTime="2026-11-06T14:59:02.8567359+05:30" endTime="2026-11-06T14:59:02.8571542+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5525c47e-4590-4e16-a4a1-f4ea364dc32d" />
+    <UnitTestResult executionId="7205feb6-9e5f-48fe-9ed9-f1a1cb41dc24" testId="9f28ed9b-4ee3-8860-da6e-81430ba32304" testName="SQLDiff.Tests.PreflightTests.RequiredColumnWithoutDefaultBlocksOnPopulatedTable" computerName="HP-5CG4484Q9K" duration="00:00:00.0012267" startTime="2026-11-06T14:59:02.6464787+05:30" endTime="2026-11-06T14:59:02.6611210+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7205feb6-9e5f-48fe-9ed9-f1a1cb41dc24" />
+    <UnitTestResult executionId="9fa00916-97c8-4521-9e38-298779451395" testId="71eee5a0-68ef-4313-5bc3-8326bf9b4a23" testName="SQLDiff.Tests.ProviderAndMigrationTests.MySqlTlsVerifiesIdentityByDefault(provider: &quot;MySql&quot;)" computerName="HP-5CG4484Q9K" duration="00:00:00.0746499" startTime="2026-11-06T14:59:02.6118311+05:30" endTime="2026-11-06T14:59:02.6266608+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9fa00916-97c8-4521-9e38-298779451395" />
+    <UnitTestResult executionId="65fcb165-8a37-4d9f-be3f-70d37fb2093d" testId="406846b2-6719-d7f6-3507-f3b8ec7e31f4" testName="SQLDiff.Tests.SqlDeploymentIntegrationTests.EditedWrongTargetAndRollbackRequestsAreRejectedAndPlansCannotReplay" computerName="HP-5CG4484Q9K" duration="00:00:00.0010000" startTime="2026-11-06T14:59:02.5601916+05:30" endTime="2026-11-06T14:59:02.5688605+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="65fcb165-8a37-4d9f-be3f-70d37fb2093d">
+      <Output>
+        <ErrorInfo>
+          <Message>Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="bbdc2fef-005e-4f55-b73c-b999319857fc" testId="dfc8a1dd-ec9b-8f36-3300-a61444781eb2" testName="SQLDiff.Tests.HttpSecurityTests.LocalApiRejectsMissingSecretsCrossOriginAndLegacyBypassesAndNeverListsPasswords" computerName="HP-5CG4484Q9K" duration="00:00:00.7387308" startTime="2026-11-06T14:59:02.5628952+05:30" endTime="2026-11-06T14:59:03.2772594+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bbdc2fef-005e-4f55-b73c-b999319857fc" />
+    <UnitTestResult executionId="6098cd6f-f61e-452f-9a0d-26a91a5dfa99" testId="e1c0bb90-5be1-c2cd-7a13-7ef9977d13b4" testName="SQLDiff.Tests.ProfileServiceTests.DeleteProfile_Removes_Profile" computerName="HP-5CG4484Q9K" duration="00:00:00.0392218" startTime="2026-11-06T14:59:02.7382884+05:30" endTime="2026-11-06T14:59:02.7773366+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6098cd6f-f61e-452f-9a0d-26a91a5dfa99" />
+    <UnitTestResult executionId="bed756a0-cf17-44ec-93af-11593ea5c2bf" testId="8a02ca6a-201a-ecad-c0b8-76c113af5e4a" testName="SQLDiff.Tests.ProviderAndMigrationTests.IdentifiersAreQuoted(provider: &quot;SqlServer&quot;, expected: &quot;[a]]b]&quot;, identifier: &quot;a]b&quot;)" computerName="HP-5CG4484Q9K" duration="00:00:00.0004806" startTime="2026-11-06T14:59:02.6103863+05:30" endTime="2026-11-06T14:59:02.6105578+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bed756a0-cf17-44ec-93af-11593ea5c2bf" />
+    <UnitTestResult executionId="6d6e991b-545f-4e9a-9d7f-bab23d3edbc9" testId="00258d46-ccaf-1e8b-8bb0-759243a5384e" testName="SQLDiff.Tests.SchemaDiagramTests.RelationshipsAreNeverGuessedFromColumnNames" computerName="HP-5CG4484Q9K" duration="00:00:00.0006749" startTime="2026-11-06T14:59:02.6651650+05:30" endTime="2026-11-06T14:59:02.6671967+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6d6e991b-545f-4e9a-9d7f-bab23d3edbc9" />
+    <UnitTestResult executionId="039e72fd-ef12-44f6-b02c-173b94dc9af3" testId="75f0dc50-27d3-a45a-ff73-ef61a424eaa4" testName="SQLDiff.Tests.ProviderAndMigrationTests.AssessmentAcceptsSupportedEmptyTargetMapping" computerName="HP-5CG4484Q9K" duration="00:00:00.0005852" startTime="2026-11-06T14:59:02.8561680+05:30" endTime="2026-11-06T14:59:02.8566042+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="039e72fd-ef12-44f6-b02c-173b94dc9af3" />
+    <UnitTestResult executionId="36a0eedc-fe05-455d-84c5-a3a65ddefa2f" testId="71e9112d-b258-8a08-24ac-e8984ef54031" testName="SQLDiff.Tests.ProviderAndMigrationTests.UnknownProviderAndInvalidPortAreRejected" computerName="HP-5CG4484Q9K" duration="00:00:00.0014706" startTime="2026-11-06T14:59:02.8590935+05:30" endTime="2026-11-06T14:59:02.8594721+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="36a0eedc-fe05-455d-84c5-a3a65ddefa2f" />
+    <UnitTestResult executionId="6652d70f-b432-45d9-bd43-76c2c6f96a16" testId="3e1538b0-0aee-8d89-64d6-03516022f0f8" testName="SQLDiff.Tests.ComparisonAccuracyTests.MeaningfulTextIsPreserved(source: &quot;SELECT 'it''s A'&quot;, target: &quot;SELECT 'it''s a'&quot;)" computerName="HP-5CG4484Q9K" duration="00:00:00.0000032" startTime="2026-11-06T14:59:02.6154377+05:30" endTime="2026-11-06T14:59:02.6155978+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6652d70f-b432-45d9-bd43-76c2c6f96a16" />
+    <UnitTestResult executionId="a367c56b-3fbc-4a09-9936-f50fa309d41f" testId="8f0f4f8a-e9c7-5350-5be2-1a6157ba6161" testName="SQLDiff.Tests.SqlDeploymentIntegrationTests.SourceDriftAfterApprovalBlocksDeployment" computerName="HP-5CG4484Q9K" duration="00:00:00.0010000" startTime="2026-11-06T14:59:02.5830549+05:30" endTime="2026-11-06T14:59:02.5831041+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a367c56b-3fbc-4a09-9936-f50fa309d41f">
+      <Output>
+        <ErrorInfo>
+          <Message>Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="a529ab09-5867-4d37-9c95-48ddcaf3b39c" testId="6cc5f07b-981e-2efd-e865-a236877d8fb2" testName="SQLDiff.Tests.SchemaComparisonAndRiskTests.RollbackScript_Generates_Inverses_Accurately" computerName="HP-5CG4484Q9K" duration="00:00:00.0187482" startTime="2026-11-06T14:59:02.6477626+05:30" endTime="2026-11-06T14:59:02.6654250+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a529ab09-5867-4d37-9c95-48ddcaf3b39c" />
+    <UnitTestResult executionId="7bc67dbc-3f8a-4f5b-b0c0-2b8130556136" testId="9919f488-e604-3ab7-a6e4-1f26ed54a0e8" testName="SQLDiff.Tests.ProviderAndMigrationTests.EverySourceTableRequiresAnExplicitMapping" computerName="HP-5CG4484Q9K" duration="00:00:00.0003279" startTime="2026-11-06T14:59:05.8792522+05:30" endTime="2026-11-06T14:59:05.8793803+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7bc67dbc-3f8a-4f5b-b0c0-2b8130556136" />
+    <UnitTestResult executionId="b7c9816c-cce8-4999-941d-1f62f8adc780" testId="5dac7695-5b4c-b3d9-8b09-4335d047852d" testName="SQLDiff.Tests.SchemaDiagramTests.InvisibleReferencedTablesAreReportedWithoutInventingNodes" computerName="HP-5CG4484Q9K" duration="00:00:00.0809194" startTime="2026-11-06T14:59:02.5617917+05:30" endTime="2026-11-06T14:59:02.6161650+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b7c9816c-cce8-4999-941d-1f62f8adc780" />
+    <UnitTestResult executionId="1a5e33df-7d50-4d06-aceb-9ae95cd2e74f" testId="21497ea2-76c3-b33f-d1ff-f020ae943d50" testName="SQLDiff.Tests.ComparisonAccuracyTests.MaxToFiniteLengthIsHighRisk" computerName="HP-5CG4484Q9K" duration="00:00:00.0005809" startTime="2026-11-06T14:59:02.6429302+05:30" endTime="2026-11-06T14:59:02.6430621+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1a5e33df-7d50-4d06-aceb-9ae95cd2e74f" />
+    <UnitTestResult executionId="d0d59e89-68c8-42c6-b403-2e9dacd53c37" testId="abc5c578-2b2c-9530-a257-9ef5e8181a5f" testName="SQLDiff.Tests.PreflightTests.UniqueKeyChecksDuplicateGroups" computerName="HP-5CG4484Q9K" duration="00:00:00.0991383" startTime="2026-11-06T14:59:02.5628671+05:30" endTime="2026-11-06T14:59:02.6343063+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d0d59e89-68c8-42c6-b403-2e9dacd53c37" />
+    <UnitTestResult executionId="85dffd44-72b2-4b43-8eaf-ab4e46971d2a" testId="cbd484cd-ca71-5ca4-81d8-cbc4a25ce232" testName="SQLDiff.Tests.ComparisonAccuracyTests.MeaningfulTextIsPreserved(source: &quot;SELECT [CaseSensitive]&quot;, target: &quot;SELECT [casesensitive]&quot;)" computerName="HP-5CG4484Q9K" duration="00:00:00.0049268" startTime="2026-11-06T14:59:02.6089619+05:30" endTime="2026-11-06T14:59:02.6120160+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="85dffd44-72b2-4b43-8eaf-ab4e46971d2a" />
+    <UnitTestResult executionId="35fab21e-0463-4afa-9ad6-5058437cd095" testId="67239db4-e407-45fd-6846-b4681f635f65" testName="SQLDiff.Tests.ProviderAndMigrationTests.IncompleteMetadataPrivilegesAndRoleOnlyGrantsAreRejected" computerName="HP-5CG4484Q9K" duration="00:00:00.0021915" startTime="2026-11-06T14:59:02.7375512+05:30" endTime="2026-11-06T14:59:02.7396381+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="35fab21e-0463-4afa-9ad6-5058437cd095" />
+    <UnitTestResult executionId="7eb9b220-5ed8-40da-96b8-e75c1f4f9a27" testId="7a9b91ec-71db-7fb2-a974-47b2a03167d8" testName="SQLDiff.Tests.ProviderAndMigrationTests.IdentifiersAreQuoted(provider: &quot;MySql&quot;, expected: &quot;`a``b`&quot;, identifier: &quot;a`b&quot;)" computerName="HP-5CG4484Q9K" duration="00:00:00.0006870" startTime="2026-11-06T14:59:02.6099052+05:30" endTime="2026-11-06T14:59:02.6100871+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7eb9b220-5ed8-40da-96b8-e75c1f4f9a27" />
+    <UnitTestResult executionId="0c0e5b0a-72b5-4ed6-845b-adaceea9c506" testId="a0e3b42d-7693-2ead-b6d6-6f294e712ba8" testName="SQLDiff.Tests.ProviderAndMigrationTests.JournalSerializesConcurrentUpdatesAndEnforcesSingleOwner" computerName="HP-5CG4484Q9K" duration="00:00:02.7851604" startTime="2026-11-06T14:59:02.8869652+05:30" endTime="2026-11-06T14:59:05.6720691+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0c0e5b0a-72b5-4ed6-845b-adaceea9c506" />
+    <UnitTestResult executionId="a2e02637-42dc-4359-be5b-f6c62b09f2c1" testId="b0d39a3f-04c1-f301-0486-76ffc800cd9a" testName="SQLDiff.Tests.SchemaDiagramTests.ProviderMismatchAndPermissionErrorsHaveActionableSafeMessages" computerName="HP-5CG4484Q9K" duration="00:00:00.0010330" startTime="2026-11-06T14:59:02.6634095+05:30" endTime="2026-11-06T14:59:02.6641420+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a2e02637-42dc-4359-be5b-f6c62b09f2c1" />
+    <UnitTestResult executionId="b9218905-1e33-49d6-8e8e-b81059ccb6c6" testId="332b66b4-aefd-7a40-02b5-72ec29c3b7bc" testName="SQLDiff.Tests.SqlDeploymentIntegrationTests.AuditTamperingBlocksBeforeDdl" computerName="HP-5CG4484Q9K" duration="00:00:00.0010000" startTime="2026-11-06T14:59:02.5946107+05:30" endTime="2026-11-06T14:59:02.5946608+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b9218905-1e33-49d6-8e8e-b81059ccb6c6">
+      <Output>
+        <ErrorInfo>
+          <Message>Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="40884e76-078d-4c1b-b7d4-1ba5c802c959" testId="d0389ca2-550d-67e9-31b7-2746b5092996" testName="SQLDiff.Tests.ComparisonAccuracyTests.MeaningfulTextIsPreserved(source: &quot;SELECT 'a  b'&quot;, target: &quot;SELECT 'a b'&quot;)" computerName="HP-5CG4484Q9K" duration="00:00:00.0000032" startTime="2026-11-06T14:59:02.6149748+05:30" endTime="2026-11-06T14:59:02.6151347+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="40884e76-078d-4c1b-b7d4-1ba5c802c959" />
+    <UnitTestResult executionId="a6206a70-fa8b-421b-bdec-525b02d04354" testId="3c54b7e7-87c2-5ee6-7895-b124fcc71463" testName="SQLDiff.Tests.SchemaComparisonAndRiskTests.HighRisk_Detected_When_Column_Length_Shortened" computerName="HP-5CG4484Q9K" duration="00:00:00.0007008" startTime="2026-11-06T14:59:02.6674736+05:30" endTime="2026-11-06T14:59:02.6675071+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a6206a70-fa8b-421b-bdec-525b02d04354" />
+    <UnitTestResult executionId="4a40386f-6e64-4b5d-aa83-6a87b437bba9" testId="103df94d-d492-f9bc-ed82-bff088594b6c" testName="SQLDiff.Tests.SqlDeploymentIntegrationTests.SqlErrorRollsBackOpenFixtureTransactionAcrossBatches" computerName="HP-5CG4484Q9K" duration="00:00:00.0010000" startTime="2026-11-06T14:59:02.5949322+05:30" endTime="2026-11-06T14:59:02.5949529+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4a40386f-6e64-4b5d-aa83-6a87b437bba9">
+      <Output>
+        <ErrorInfo>
+          <Message>Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="eae96279-43ad-4289-bf8f-d620f6eba0b7" testId="2b76f140-36ac-a2bf-b0b8-d2ae047155b6" testName="SQLDiff.Tests.ProviderCatalogIntegrationTests.SqlCatalogPreservesIdentityComputedConstraintsAndForeignKeyOrder" computerName="HP-5CG4484Q9K" duration="00:00:00.0010000" startTime="2026-11-06T14:59:02.5830872+05:30" endTime="2026-11-06T14:59:02.5834779+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eae96279-43ad-4289-bf8f-d620f6eba0b7">
+      <Output>
+        <ErrorInfo>
+          <Message>Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="4c8284e1-e92f-40bd-928f-fb898bf9ceb8" testId="a5bdff30-ed19-f95e-bbb3-a7fa8732167c" testName="SQLDiff.Tests.ProfileServiceTests.SaveProfile_Supports_Editing_Existing_Profile_By_Id_Even_When_Renamed" computerName="HP-5CG4484Q9K" duration="00:00:00.0202702" startTime="2026-11-06T14:59:02.7178542+05:30" endTime="2026-11-06T14:59:02.7380834+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4c8284e1-e92f-40bd-928f-fb898bf9ceb8" />
+    <UnitTestResult executionId="feebb8b4-d38b-4aa8-a993-8b9a09f2f768" testId="c04875d1-7545-6e01-4c5c-dc7afc39778e" testName="SQLDiff.Tests.EnterpriseSecurityTests.SqlBatchParserPreservesGoInsideStringsAndComments" computerName="HP-5CG4484Q9K" duration="00:00:00.1081373" startTime="2026-11-06T14:59:02.7736762+05:30" endTime="2026-11-06T14:59:02.8816656+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="feebb8b4-d38b-4aa8-a993-8b9a09f2f768" />
+    <UnitTestResult executionId="47459e66-53e3-4b55-922f-2c03f3b2e385" testId="e3db9e3e-2f49-1b68-21e9-3a922e686913" testName="SQLDiff.Tests.ExternalProviderIntegrationTests.PostgreSqlCreatesAndVerifiesAnApprovedTable" computerName="HP-5CG4484Q9K" duration="00:00:00.0010000" startTime="2026-11-06T14:59:02.5956965+05:30" endTime="2026-11-06T14:59:02.5957154+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="47459e66-53e3-4b55-922f-2c03f3b2e385">
+      <Output>
+        <ErrorInfo>
+          <Message>Set SQLDIFF_TEST_POSTGRESQL to JSON test connection config or SQLDIFF_TEST_POSTGRESQL_PROFILE to a saved profile name/ID. Tests create/drop disposable databases only.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="b2e59e06-a531-4920-99a2-50c0f6db6a2b" testId="b582720f-220c-b84b-b8c3-6cd40d9c62a3" testName="SQLDiff.Tests.PreflightTests.NullsAndOversizedValuesBlockExecutionWithCounts" computerName="HP-5CG4484Q9K" duration="00:00:00.0052841" startTime="2026-11-06T14:59:02.6363541+05:30" endTime="2026-11-06T14:59:02.6413659+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b2e59e06-a531-4920-99a2-50c0f6db6a2b" />
+    <UnitTestResult executionId="7f4f2830-3d6f-4ae9-8f89-298dc2962e28" testId="c4759a6a-7490-6f19-174c-0eff169ea839" testName="SQLDiff.Tests.SchemaDiagramTests.DiagramProjectionExcludesRoutineBodiesAndDdl" computerName="HP-5CG4484Q9K" duration="00:00:00.0125187" startTime="2026-11-06T14:59:02.6673202+05:30" endTime="2026-11-06T14:59:02.6783825+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7f4f2830-3d6f-4ae9-8f89-298dc2962e28" />
+    <UnitTestResult executionId="903aac4f-c984-4411-ab78-ffef44300450" testId="d5a885e2-7bfc-5205-1e26-43620187f301" testName="SQLDiff.Tests.SchemaComparisonAndRiskTests.Table_Difference_Generates_Granular_Inverse_RollbackScript" computerName="HP-5CG4484Q9K" duration="00:00:00.0009659" startTime="2026-11-06T14:59:02.6676016+05:30" endTime="2026-11-06T14:59:02.6680032+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="903aac4f-c984-4411-ab78-ffef44300450" />
+    <UnitTestResult executionId="b15872ab-8a07-4391-954a-57d26d987d03" testId="a9a34eeb-35fc-bf06-89a2-8ee62b40b867" testName="SQLDiff.Tests.ExternalProviderIntegrationTests.MariaDbCreatesAndVerifiesAnApprovedTable" computerName="HP-5CG4484Q9K" duration="00:00:00.0010000" startTime="2026-11-06T14:59:02.5960502+05:30" endTime="2026-11-06T14:59:02.5960741+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b15872ab-8a07-4391-954a-57d26d987d03">
+      <Output>
+        <ErrorInfo>
+          <Message>Set SQLDIFF_TEST_MARIADB to JSON test connection config or SQLDIFF_TEST_MARIADB_PROFILE to a saved profile name/ID. Tests create/drop disposable databases only.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="6e39ff17-801e-4c2e-a284-60f71d14ae14" testId="e53a84a0-f625-77a7-5cf0-541402219c93" testName="SQLDiff.Tests.ProjectServiceTests.ProjectsAndWorkspaceRoundTripWithoutCredentials" computerName="HP-5CG4484Q9K" duration="00:00:00.1473694" startTime="2026-11-06T14:59:02.5616924+05:30" endTime="2026-11-06T14:59:02.6826521+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6e39ff17-801e-4c2e-a284-60f71d14ae14" />
+    <UnitTestResult executionId="602f66f9-79ce-446e-be2a-3086de475195" testId="94c8f0f4-2e4e-86d2-df86-4838e9072946" testName="SQLDiff.Tests.ComparisonAccuracyTests.AddedColumnIncludesDefaultAndRollbackRemovesItFirst" computerName="HP-5CG4484Q9K" duration="00:00:00.0003636" startTime="2026-11-06T14:59:02.6432799+05:30" endTime="2026-11-06T14:59:02.6433664+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="602f66f9-79ce-446e-be2a-3086de475195" />
+    <UnitTestResult executionId="7eafd403-4894-46b6-abcc-794b192f3159" testId="970da135-10b0-cc8f-a099-b6242d1f55e9" testName="SQLDiff.Tests.EnterpriseSecurityTests.SessionRequiresExactRandomSecret" computerName="HP-5CG4484Q9K" duration="00:00:00.0006725" startTime="2026-11-06T14:59:02.8854103+05:30" endTime="2026-11-06T14:59:02.8856437+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7eafd403-4894-46b6-abcc-794b192f3159" />
+    <UnitTestResult executionId="4eaa7862-154d-45a8-a52a-737aa13b116f" testId="c5eb15cd-805c-a86c-c75d-d0038a9031a4" testName="SQLDiff.Tests.ProviderAndMigrationTests.SavedCredentialsCannotCrossProviderOrPortBindings" computerName="HP-5CG4484Q9K" duration="00:00:00.1157160" startTime="2026-11-06T14:59:02.7402797+05:30" endTime="2026-11-06T14:59:02.8559680+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4eaa7862-154d-45a8-a52a-737aa13b116f" />
+    <UnitTestResult executionId="a36c15c4-0aeb-4ae3-8c8e-ea108ab661c1" testId="fcce3533-0892-68aa-6a6d-7ce4b129bfcd" testName="SQLDiff.Tests.ProfileServiceTests.SaveProfile_Updates_Existing_Profile_With_Same_Name" computerName="HP-5CG4484Q9K" duration="00:00:00.0142564" startTime="2026-11-06T14:59:02.9326232+05:30" endTime="2026-11-06T14:59:02.9468283+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a36c15c4-0aeb-4ae3-8c8e-ea108ab661c1" />
+    <UnitTestResult executionId="a68093ff-22be-4342-b259-7ff45143a04a" testId="092c0425-158e-011b-3ba4-534098ba987d" testName="SQLDiff.Tests.SqlDeploymentIntegrationTests.IdentityOnlyChangeIsDetectedAndTableRecreationIsBlocked" computerName="HP-5CG4484Q9K" duration="00:00:00.0010000" startTime="2026-11-06T14:59:02.5952215+05:30" endTime="2026-11-06T14:59:02.5952412+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a68093ff-22be-4342-b259-7ff45143a04a">
+      <Output>
+        <ErrorInfo>
+          <Message>Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="173006bb-cb90-4a4c-ae6a-c67e9b7b14f6" testId="bd6abee2-cb68-a722-ddbe-0d867f4c383e" testName="SQLDiff.Tests.SchemaDiagramTests.SelfReferencesRemainDeclaredRelationships" computerName="HP-5CG4484Q9K" duration="00:00:00.0005451" startTime="2026-11-06T14:59:02.6642996+05:30" endTime="2026-11-06T14:59:02.6649335+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="173006bb-cb90-4a4c-ae6a-c67e9b7b14f6" />
+    <UnitTestResult executionId="eb6abf35-d328-47fc-961e-f539fd7abb2a" testId="4970b4c9-7a40-dce1-23f9-28970456bebd" testName="SQLDiff.Tests.ComparisonAccuracyTests.RemovingDefaultDropsConstraintWithoutAddingReplacement" computerName="HP-5CG4484Q9K" duration="00:00:00.0003401" startTime="2026-11-06T14:59:02.6435221+05:30" endTime="2026-11-06T14:59:02.6436038+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eb6abf35-d328-47fc-961e-f539fd7abb2a" />
+    <UnitTestResult executionId="626c0acc-ccc7-4af8-9745-358ea5769567" testId="18043b34-04c5-cd23-20a8-24f10665e408" testName="SQLDiff.Tests.ProviderAndMigrationTests.ExactDecimalNormalizationDoesNotRoundAtDotNetPrecision" computerName="HP-5CG4484Q9K" duration="00:00:00.0001286" startTime="2026-11-06T14:59:02.8800738+05:30" endTime="2026-11-06T14:59:02.8801348+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="626c0acc-ccc7-4af8-9745-358ea5769567" />
+    <UnitTestResult executionId="31a8a21b-b059-491d-91d4-bf12ac649d20" testId="bdf58dbe-ed52-9e52-09d9-20ef2ab925d6" testName="SQLDiff.Tests.ProviderAndMigrationTests.LegacyConnectionsDefaultToSqlServer" computerName="HP-5CG4484Q9K" duration="00:00:00.0001470" startTime="2026-11-06T14:59:02.8596565+05:30" endTime="2026-11-06T14:59:02.8597013+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="31a8a21b-b059-491d-91d4-bf12ac649d20" />
+    <UnitTestResult executionId="e772690e-a7b8-407b-a869-03d875d1c9a1" testId="f1287e9f-f809-6a01-4661-72a86185f2cb" testName="SQLDiff.Tests.ProviderAndMigrationTests.IdentifiersAreQuoted(provider: &quot;PostgreSql&quot;, expected: &quot;\&quot;a\&quot;\&quot;b\&quot;&quot;, identifier: &quot;a\&quot;b&quot;)" computerName="HP-5CG4484Q9K" duration="00:00:00.0000098" startTime="2026-11-06T14:59:02.6110830+05:30" endTime="2026-11-06T14:59:02.6113911+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e772690e-a7b8-407b-a869-03d875d1c9a1" />
+    <UnitTestResult executionId="5883b642-1c3c-49a7-8212-ff7d62e70db0" testId="1a36f526-fd04-e6a6-6423-b8615d976c92" testName="SQLDiff.Tests.ProviderAndMigrationTests.SqlClientCannotAccidentallyOpenAnotherProvider" computerName="HP-5CG4484Q9K" duration="00:00:00.0007217" startTime="2026-11-06T14:59:05.6730271+05:30" endTime="2026-11-06T14:59:05.6733450+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5883b642-1c3c-49a7-8212-ff7d62e70db0" />
+    <UnitTestResult executionId="07580688-e470-4ddc-82b7-5a7e9a38a83c" testId="1a9336f7-e816-1173-9dac-34ec22d5c207" testName="SQLDiff.Tests.EnterpriseSecurityTests.UnresolvedAuditBlocksDeploymentUntilExplicitReviewedAcknowledgment" computerName="HP-5CG4484Q9K" duration="00:00:00.2265229" startTime="2026-11-06T14:59:02.6084535+05:30" endTime="2026-11-06T14:59:02.7734925+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="07580688-e470-4ddc-82b7-5a7e9a38a83c" />
+    <UnitTestResult executionId="3dff0ce0-ae9e-4196-bdf2-5b2867661315" testId="7a6bbd6a-a189-361b-0952-a24b4075598f" testName="SQLDiff.Tests.ComparisonAccuracyTests.FormattingAndCommentsCanBeIgnored(source: &quot;SELECT 1+2&quot;, target: &quot;SELECT 1 + 2&quot;)" computerName="HP-5CG4484Q9K" duration="00:00:00.0000555" startTime="2026-11-06T14:59:02.6086952+05:30" endTime="2026-11-06T14:59:02.6087711+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3dff0ce0-ae9e-4196-bdf2-5b2867661315" />
+    <UnitTestResult executionId="e08c7d2e-65e6-47d1-ad8c-d29cdf1505e7" testId="76c59cf6-2f28-e473-f7cb-ea5b20bf456f" testName="SQLDiff.Tests.EnterpriseSecurityTests.AuditDetectsChangesAndTruncation" computerName="HP-5CG4484Q9K" duration="00:00:00.0575875" startTime="2026-11-06T14:59:02.8867428+05:30" endTime="2026-11-06T14:59:02.9433483+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e08c7d2e-65e6-47d1-ad8c-d29cdf1505e7" />
+    <UnitTestResult executionId="3a8805cd-2d56-4c03-8439-6ae149a2301b" testId="87d2bfcb-bc80-37d6-e55e-2e2f15ac179a" testName="SQLDiff.Tests.ProviderAndMigrationTests.CanonicalHashPreservesUnicodeBinaryAndNumericValues" computerName="HP-5CG4484Q9K" duration="00:00:00.0009127" startTime="2026-11-06T14:59:05.8797305+05:30" endTime="2026-11-06T14:59:05.8803543+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3a8805cd-2d56-4c03-8439-6ae149a2301b" />
+    <UnitTestResult executionId="455a516c-e553-45a3-857d-1a94ebe2643f" testId="8c81631e-5fca-aabc-30e2-9abcd7bcd7ee" testName="SQLDiff.Tests.SchemaComparisonAndRiskTests.LowRisk_Detected_When_Adding_New_Table_With_Existence_Check" computerName="HP-5CG4484Q9K" duration="00:00:00.0968659" startTime="2026-11-06T14:59:02.5617747+05:30" endTime="2026-11-06T14:59:02.6325369+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="455a516c-e553-45a3-857d-1a94ebe2643f" />
+    <UnitTestResult executionId="9dbd1fc9-f531-4a1f-8daf-f85f3d2ba449" testId="846906b9-a764-0a36-d6ac-5f5c1c0e23fc" testName="SQLDiff.Tests.ProviderAndMigrationTests.ExistingTargetDataAndObjectsBlockMigration" computerName="HP-5CG4484Q9K" duration="00:00:00.0290320" startTime="2026-11-06T14:59:02.7092594+05:30" endTime="2026-11-06T14:59:02.7373930+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9dbd1fc9-f531-4a1f-8daf-f85f3d2ba449" />
+    <UnitTestResult executionId="5dd4f583-623e-46c5-8c89-35762f629cd9" testId="710492f6-e14d-df9c-b459-2c59fb16775e" testName="SQLDiff.Tests.SchemaComparisonAndRiskTests.HighRisk_Detected_When_Column_Dropped" computerName="HP-5CG4484Q9K" duration="00:00:00.0116725" startTime="2026-11-06T14:59:02.6327448+05:30" endTime="2026-11-06T14:59:02.6442164+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5dd4f583-623e-46c5-8c89-35762f629cd9" />
+    <UnitTestResult executionId="a25e764f-3f09-4481-b755-624e1aa2b677" testId="ca71b781-f2da-0e92-7828-f9dea4059f23" testName="SQLDiff.Tests.ProfileServiceTests.TurningOffRememberPasswordRemovesProtectedSecret" computerName="HP-5CG4484Q9K" duration="00:00:00.0260735" startTime="2026-11-06T14:59:02.8068727+05:30" endTime="2026-11-06T14:59:02.8329339+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a25e764f-3f09-4481-b755-624e1aa2b677" />
+    <UnitTestResult executionId="20f3184e-7f93-4752-9775-e84b5e455e0f" testId="bd89cfe9-f951-7110-b73b-864f78d29cc2" testName="SQLDiff.Tests.SqlDeploymentIntegrationTests.PreflightCountsNullsAndOversizedValuesBeforeDdl" computerName="HP-5CG4484Q9K" duration="00:00:00.0010000" startTime="2026-11-06T14:59:02.5838959+05:30" endTime="2026-11-06T14:59:02.5839277+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="20f3184e-7f93-4752-9775-e84b5e455e0f">
+      <Output>
+        <ErrorInfo>
+          <Message>Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="fb12c0ce-e2dc-44c9-86f9-51787814a979" testId="46f2f0dc-bc18-62fb-8633-e58cd650fa32" testName="SQLDiff.Tests.ComparisonAccuracyTests.FormattingAndCommentsCanBeIgnored(source: &quot;SELECT -- line comment\n 'Keep -- this'&quot;, target: &quot;SELECT 'Keep -- this'&quot;)" computerName="HP-5CG4484Q9K" duration="00:00:00.0105482" startTime="2026-11-06T14:59:02.5617547+05:30" endTime="2026-11-06T14:59:02.6005776+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fb12c0ce-e2dc-44c9-86f9-51787814a979" />
+    <UnitTestResult executionId="bc5c3aea-44d1-4852-b4a9-1f032ba59a23" testId="e7b11b72-adc7-77a1-3ff4-b563f3be42fa" testName="SQLDiff.Tests.SchemaComparisonAndRiskTests.HighRisk_Detected_When_Table_Dropped" computerName="HP-5CG4484Q9K" duration="00:00:00.0021947" startTime="2026-11-06T14:59:02.6445523+05:30" endTime="2026-11-06T14:59:02.6465513+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bc5c3aea-44d1-4852-b4a9-1f032ba59a23" />
+    <UnitTestResult executionId="a5a75cd7-840d-47c8-8027-85f17a9be92f" testId="8865ab3f-ef75-7576-067b-92bc5b68d1f5" testName="SQLDiff.Tests.ProviderAndMigrationTests.PostgreSqlTlsVerifiesIdentityByDefault" computerName="HP-5CG4484Q9K" duration="00:00:00.0808910" startTime="2026-11-06T14:59:02.6286449+05:30" endTime="2026-11-06T14:59:02.7083218+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a5a75cd7-840d-47c8-8027-85f17a9be92f" />
+    <UnitTestResult executionId="629afa0d-a530-46dd-8796-9393c5f3be8b" testId="941f1e34-be31-bd6f-284c-9f3ed3fde199" testName="SQLDiff.Tests.ComparisonAccuracyTests.MeaningfulTextIsPreserved(source: &quot;SELECT 'Active'&quot;, target: &quot;SELECT 'active'&quot;)" computerName="HP-5CG4484Q9K" duration="00:00:00.0000176" startTime="2026-11-06T14:59:02.6145463+05:30" endTime="2026-11-06T14:59:02.6146926+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="629afa0d-a530-46dd-8796-9393c5f3be8b" />
+    <UnitTestResult executionId="cbb8234c-b1b1-4c9f-bb85-fca12ef26162" testId="fa5d1722-0a81-a102-d04e-a0c79ec68595" testName="SQLDiff.Tests.PreflightTests.StaleComparisonBlocksWithoutQueryingData" computerName="HP-5CG4484Q9K" duration="00:00:00.0005354" startTime="2026-11-06T14:59:02.6461811+05:30" endTime="2026-11-06T14:59:02.6463037+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cbb8234c-b1b1-4c9f-bb85-fca12ef26162" />
+    <UnitTestResult executionId="4b9e7b2b-2c7d-44b6-813c-bed2c0e7ed02" testId="a0201d89-7c90-2631-165f-d98d8b944b43" testName="SQLDiff.Tests.PreflightTests.FailedDataCheckBlocksInsteadOfPassing" computerName="HP-5CG4484Q9K" duration="00:00:00.0136378" startTime="2026-11-06T14:59:02.6612712+05:30" endTime="2026-11-06T14:59:02.6614224+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4b9e7b2b-2c7d-44b6-813c-bed2c0e7ed02" />
+    <UnitTestResult executionId="62443b2a-f6d0-42ec-968c-b8289285ca07" testId="1aeead72-bee3-7f69-94c1-ed7b78c00890" testName="SQLDiff.Tests.ComparisonAccuracyTests.FormattingAndCommentsCanBeIgnored(source: &quot;SELECT /* comment /* nested */ end */ 1&quot;, target: &quot;SELECT 1&quot;)" computerName="HP-5CG4484Q9K" duration="00:00:00.0002456" startTime="2026-11-06T14:59:02.6084124+05:30" endTime="2026-11-06T14:59:02.6085485+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="62443b2a-f6d0-42ec-968c-b8289285ca07" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.SqlClientCannotAccidentallyOpenAnotherProvider" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="1a36f526-fd04-e6a6-6423-b8615d976c92">
+      <Execution id="5883b642-1c3c-49a7-8212-ff7d62e70db0" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="SqlClientCannotAccidentallyOpenAnotherProvider" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.EverySourceTableRequiresAnExplicitMapping" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="9919f488-e604-3ab7-a6e4-1f26ed54a0e8">
+      <Execution id="7bc67dbc-3f8a-4f5b-b0c0-2b8130556136" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="EverySourceTableRequiresAnExplicitMapping" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaDiagramTests.ProviderMismatchAndPermissionErrorsHaveActionableSafeMessages" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="b0d39a3f-04c1-f301-0486-76ffc800cd9a">
+      <Execution id="a2e02637-42dc-4359-be5b-f6c62b09f2c1" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaDiagramTests" name="ProviderMismatchAndPermissionErrorsHaveActionableSafeMessages" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProfileServiceTests.AddRecent_Deduplicates_And_Keeps_Most_Recent_First" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="d1fcffe8-8aed-bff9-2e94-4f4eea7d2841">
+      <Execution id="5061be16-61ae-4e7d-98f3-c1e2b645d8c8" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProfileServiceTests" name="AddRecent_Deduplicates_And_Keeps_Most_Recent_First" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderCatalogIntegrationTests.DiagramUsesVisibleMetadataWithoutRequiringDatabaseWidePrivilegesOrReadingRows" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="e52cea05-a816-601e-22eb-854653d11559">
+      <Execution id="d0c20ab1-cc3e-46d5-8ee2-b1dc8ad68853" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderCatalogIntegrationTests" name="DiagramUsesVisibleMetadataWithoutRequiringDatabaseWidePrivilegesOrReadingRows" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProjectServiceTests.ProjectsAndWorkspaceRoundTripWithoutCredentials" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="e53a84a0-f625-77a7-5cf0-541402219c93">
+      <Execution id="6e39ff17-801e-4c2e-a284-60f71d14ae14" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProjectServiceTests" name="ProjectsAndWorkspaceRoundTripWithoutCredentials" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.IncompleteMetadataPrivilegesAndRoleOnlyGrantsAreRejected" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="67239db4-e407-45fd-6846-b4681f635f65">
+      <Execution id="35fab21e-0463-4afa-9ad6-5058437cd095" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="IncompleteMetadataPrivilegesAndRoleOnlyGrantsAreRejected" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProfileServiceTests.PasswordIsNotStoredWithoutOptIn" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="8b39467c-4953-517f-0dc0-c579534966e8">
+      <Execution id="edc2feb5-efb9-4851-b71b-284e1c8802ee" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProfileServiceTests" name="PasswordIsNotStoredWithoutOptIn" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.HttpSecurityTests.LocalApiRejectsMissingSecretsCrossOriginAndLegacyBypassesAndNeverListsPasswords" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="dfc8a1dd-ec9b-8f36-3300-a61444781eb2">
+      <Execution id="bbdc2fef-005e-4f55-b73c-b999319857fc" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.HttpSecurityTests" name="LocalApiRejectsMissingSecretsCrossOriginAndLegacyBypassesAndNeverListsPasswords" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ComparisonAccuracyTests.AddedColumnIncludesDefaultAndRollbackRemovesItFirst" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="94c8f0f4-2e4e-86d2-df86-4838e9072946">
+      <Execution id="602f66f9-79ce-446e-be2a-3086de475195" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ComparisonAccuracyTests" name="AddedColumnIncludesDefaultAndRollbackRemovesItFirst" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaDiagramTests.InconsistentRelationshipMetadataDoesNotProduceMisleadingEdges" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="ff2e7e97-6c1c-fe8c-e882-a2e1aa2f5a6c">
+      <Execution id="37a2cb6d-8be1-4df4-a227-5fdd7014690e" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaDiagramTests" name="InconsistentRelationshipMetadataDoesNotProduceMisleadingEdges" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ComparisonAccuracyTests.FormattingAndCommentsCanBeIgnored(source: &quot;SELECT 1+2&quot;, target: &quot;SELECT 1 + 2&quot;)" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="7a6bbd6a-a189-361b-0952-a24b4075598f">
+      <Execution id="3dff0ce0-ae9e-4196-bdf2-5b2867661315" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ComparisonAccuracyTests" name="FormattingAndCommentsCanBeIgnored" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaDiagramTests.IdentifierPunctuationAndMultipleSchemasCannotCollide" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="8d59f2a9-8803-4444-14ca-35a5f6a03187">
+      <Execution id="4e4db69d-cd2a-4229-b732-41942567d834" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaDiagramTests" name="IdentifierPunctuationAndMultipleSchemasCannotCollide" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaComparisonAndRiskTests.ColumnAdd_Contains_NotExists_Condition" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="389d6314-467e-9945-0c40-de9fe02c63b9">
+      <Execution id="73732603-eb95-4b2a-9162-d653be9d4236" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaComparisonAndRiskTests" name="ColumnAdd_Contains_NotExists_Condition" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.DatabaseCodeRequiresManualConversionAcknowledgment" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="09c95cb3-6f84-29f7-4502-552713120ed2">
+      <Execution id="04ce6444-f060-4afc-8ada-2c9251f17ec2" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="DatabaseCodeRequiresManualConversionAcknowledgment" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.CaseCollidingTargetNamesBlockMigration" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="259d1e6d-5206-4288-a2cf-7d5e907eb809">
+      <Execution id="762fabc6-486b-4319-8272-1a781cfd27b1" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="CaseCollidingTargetNamesBlockMigration" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ComparisonAccuracyTests.MeaningfulTextIsPreserved(source: &quot;SELECT 'a  b'&quot;, target: &quot;SELECT 'a b'&quot;)" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="d0389ca2-550d-67e9-31b7-2746b5092996">
+      <Execution id="40884e76-078d-4c1b-b7d4-1ba5c802c959" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ComparisonAccuracyTests" name="MeaningfulTextIsPreserved" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderCatalogIntegrationTests.SqlCatalogPreservesIdentityComputedConstraintsAndForeignKeyOrder" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="2b76f140-36ac-a2bf-b0b8-d2ae047155b6">
+      <Execution id="eae96279-43ad-4289-bf8f-d620f6eba0b7" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderCatalogIntegrationTests" name="SqlCatalogPreservesIdentityComputedConstraintsAndForeignKeyOrder" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProfileServiceTests.SaveProfile_Persists_And_Loads_Accurately" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="74e70504-af36-38f3-028e-0a8ce690488e">
+      <Execution id="8cd20749-854e-40c6-ac8e-31c792f58024" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProfileServiceTests" name="SaveProfile_Persists_And_Loads_Accurately" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaComparisonAndRiskTests.RollbackScript_Generates_Inverses_Accurately" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="6cc5f07b-981e-2efd-e865-a236877d8fb2">
+      <Execution id="a529ab09-5867-4d37-9c95-48ddcaf3b39c" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaComparisonAndRiskTests" name="RollbackScript_Generates_Inverses_Accurately" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ExternalProviderIntegrationTests.OfflineMigrationResumesAndValidatesOrRejectsTargetTampering" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="8086b334-8e9d-0933-2fc7-b860812e29b4">
+      <Execution id="49b5c7aa-61e1-4746-962d-6eae84a60795" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ExternalProviderIntegrationTests" name="OfflineMigrationResumesAndValidatesOrRejectsTargetTampering" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaDiagramTests.DiagramErrorsDistinguishTlsConfigurationTimeoutAndQueryStages" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="3face80d-c702-7e34-471c-458e44df8188">
+      <Execution id="a92c1604-d790-494b-9c54-0f4ff3519b11" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaDiagramTests" name="DiagramErrorsDistinguishTlsConfigurationTimeoutAndQueryStages" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.PreflightTests.RequiredColumnWithoutDefaultBlocksOnPopulatedTable" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="9f28ed9b-4ee3-8860-da6e-81430ba32304">
+      <Execution id="7205feb6-9e5f-48fe-9ed9-f1a1cb41dc24" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.PreflightTests" name="RequiredColumnWithoutDefaultBlocksOnPopulatedTable" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.CanonicalHashDistinguishesNullEmptyAndFieldBoundaries" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="66c690a4-f805-4597-c2a0-8d13ce07b181">
+      <Execution id="41cfa099-8cb1-4dcb-8c71-9b3cfd58ebc1" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="CanonicalHashDistinguishesNullEmptyAndFieldBoundaries" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProfileServiceTests.SaveProfile_Supports_Editing_Existing_Profile_By_Id_Even_When_Renamed" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="a5bdff30-ed19-f95e-bbb3-a7fa8732167c">
+      <Execution id="4c8284e1-e92f-40bd-928f-fb898bf9ceb8" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProfileServiceTests" name="SaveProfile_Supports_Editing_Existing_Profile_By_Id_Even_When_Renamed" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProfileServiceTests.DeleteProfile_Removes_Profile" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="e1c0bb90-5be1-c2cd-7a13-7ef9977d13b4">
+      <Execution id="6098cd6f-f61e-452f-9a0d-26a91a5dfa99" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProfileServiceTests" name="DeleteProfile_Removes_Profile" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.JournalSerializesConcurrentUpdatesAndEnforcesSingleOwner" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="a0e3b42d-7693-2ead-b6d6-6f294e712ba8">
+      <Execution id="0c0e5b0a-72b5-4ed6-845b-adaceea9c506" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="JournalSerializesConcurrentUpdatesAndEnforcesSingleOwner" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaComparisonAndRiskTests.HighRisk_Detected_When_Column_Length_Shortened" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="3c54b7e7-87c2-5ee6-7895-b124fcc71463">
+      <Execution id="a6206a70-fa8b-421b-bdec-525b02d04354" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaComparisonAndRiskTests" name="HighRisk_Detected_When_Column_Length_Shortened" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SqlDeploymentIntegrationTests.EditedWrongTargetAndRollbackRequestsAreRejectedAndPlansCannotReplay" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="406846b2-6719-d7f6-3507-f3b8ec7e31f4">
+      <Execution id="65fcb165-8a37-4d9f-be3f-70d37fb2093d" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SqlDeploymentIntegrationTests" name="EditedWrongTargetAndRollbackRequestsAreRejectedAndPlansCannotReplay" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SqlDeploymentIntegrationTests.AuditTamperingBlocksBeforeDdl" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="332b66b4-aefd-7a40-02b5-72ec29c3b7bc">
+      <Execution id="b9218905-1e33-49d6-8e8e-b81059ccb6c6" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SqlDeploymentIntegrationTests" name="AuditTamperingBlocksBeforeDdl" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProfileServiceTests.TurningOffRememberPasswordRemovesProtectedSecret" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="ca71b781-f2da-0e92-7828-f9dea4059f23">
+      <Execution id="a25e764f-3f09-4481-b755-624e1aa2b677" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProfileServiceTests" name="TurningOffRememberPasswordRemovesProtectedSecret" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.AmbiguousTemporalSemanticsAreRejected" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="8ce0883f-49ae-c541-386d-3f88287f8324">
+      <Execution id="88592365-9ad0-4141-aa56-f09fe6feac23" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="AmbiguousTemporalSemanticsAreRejected" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ComparisonAccuracyTests.DefaultOnlyChangeGeneratesForwardAndInverseConstraintChanges" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="833ef185-0b87-85f8-3e96-73b234374861">
+      <Execution id="f5dc2e79-02bf-4f94-ae6f-a9b533c50c64" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ComparisonAccuracyTests" name="DefaultOnlyChangeGeneratesForwardAndInverseConstraintChanges" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.PreflightTests.ForeignKeyChecksOrphansAndQuotesNames" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="51cd6894-34a8-eb22-b2a9-e60f96955c73">
+      <Execution id="d10be8ef-4458-4994-ba59-e51fd0ce141c" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.PreflightTests" name="ForeignKeyChecksOrphansAndQuotesNames" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaDiagramTests.InvisibleReferencedTablesAreReportedWithoutInventingNodes" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="5dac7695-5b4c-b3d9-8b09-4335d047852d">
+      <Execution id="b7c9816c-cce8-4999-941d-1f62f8adc780" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaDiagramTests" name="InvisibleReferencedTablesAreReportedWithoutInventingNodes" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.PreflightTests.StaleComparisonBlocksWithoutQueryingData" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="fa5d1722-0a81-a102-d04e-a0c79ec68595">
+      <Execution id="cbb8234c-b1b1-4c9f-bb85-fca12ef26162" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.PreflightTests" name="StaleComparisonBlocksWithoutQueryingData" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ComparisonAccuracyTests.FormattingAndCommentsCanBeIgnored(source: &quot;SELECT /* comment /* nested */ end */ 1&quot;, target: &quot;SELECT 1&quot;)" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="1aeead72-bee3-7f69-94c1-ed7b78c00890">
+      <Execution id="62443b2a-f6d0-42ec-968c-b8289285ca07" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ComparisonAccuracyTests" name="FormattingAndCommentsCanBeIgnored" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.IdentifiersAreQuoted(provider: &quot;SqlServer&quot;, expected: &quot;[a]]b]&quot;, identifier: &quot;a]b&quot;)" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="8a02ca6a-201a-ecad-c0b8-76c113af5e4a">
+      <Execution id="bed756a0-cf17-44ec-93af-11593ea5c2bf" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="IdentifiersAreQuoted" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SqlDeploymentIntegrationTests.SqlErrorRollsBackOpenFixtureTransactionAcrossBatches" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="103df94d-d492-f9bc-ed82-bff088594b6c">
+      <Execution id="4a40386f-6e64-4b5d-aa83-6a87b437bba9" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SqlDeploymentIntegrationTests" name="SqlErrorRollsBackOpenFixtureTransactionAcrossBatches" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaComparisonAndRiskTests.Table_Difference_Generates_Granular_Inverse_RollbackScript" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="d5a885e2-7bfc-5205-1e26-43620187f301">
+      <Execution id="903aac4f-c984-4411-ab78-ffef44300450" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaComparisonAndRiskTests" name="Table_Difference_Generates_Granular_Inverse_RollbackScript" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ComparisonAccuracyTests.RemovingDefaultDropsConstraintWithoutAddingReplacement" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="4970b4c9-7a40-dce1-23f9-28970456bebd">
+      <Execution id="eb6abf35-d328-47fc-961e-f539fd7abb2a" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ComparisonAccuracyTests" name="RemovingDefaultDropsConstraintWithoutAddingReplacement" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ComparisonAccuracyTests.MeaningfulTextIsPreserved(source: &quot;SELECT 'Active'&quot;, target: &quot;SELECT 'active'&quot;)" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="941f1e34-be31-bd6f-284c-9f3ed3fde199">
+      <Execution id="629afa0d-a530-46dd-8796-9393c5f3be8b" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ComparisonAccuracyTests" name="MeaningfulTextIsPreserved" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.EnterpriseSecurityTests.SessionRequiresExactRandomSecret" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="970da135-10b0-cc8f-a099-b6242d1f55e9">
+      <Execution id="7eafd403-4894-46b6-abcc-794b192f3159" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.EnterpriseSecurityTests" name="SessionRequiresExactRandomSecret" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.LegacyConnectionsDefaultToSqlServer" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="bdf58dbe-ed52-9e52-09d9-20ef2ab925d6">
+      <Execution id="31a8a21b-b059-491d-91d4-bf12ac649d20" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="LegacyConnectionsDefaultToSqlServer" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.MySqlComparisonUsesLogicalTableNamesAcrossDatabases" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="249fb174-60d2-73f2-9699-9c48587953d3">
+      <Execution id="6cb12f3d-7cdc-4997-85a3-191c493606c1" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="MySqlComparisonUsesLogicalTableNamesAcrossDatabases" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.SavedCredentialsCannotCrossProviderOrPortBindings" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="c5eb15cd-805c-a86c-c75d-d0038a9031a4">
+      <Execution id="4eaa7862-154d-45a8-a52a-737aa13b116f" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="SavedCredentialsCannotCrossProviderOrPortBindings" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaComparisonAndRiskTests.LowRisk_Detected_When_Adding_New_Table_With_Existence_Check" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="8c81631e-5fca-aabc-30e2-9abcd7bcd7ee">
+      <Execution id="455a516c-e553-45a3-857d-1a94ebe2643f" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaComparisonAndRiskTests" name="LowRisk_Detected_When_Adding_New_Table_With_Existence_Check" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.EnterpriseSecurityTests.SecureConnectionsAreTheDefault" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="a5fe0c20-7ce7-c2bd-b39a-fd81cfe091c9">
+      <Execution id="1142b712-6026-479c-8f68-0943fa3bc18f" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.EnterpriseSecurityTests" name="SecureConnectionsAreTheDefault" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.ConstantDefaultsAreTranslatedButFunctionsAreBlocked" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="31b963d4-b428-6f4c-d3a0-1c37315a3bf5">
+      <Execution id="502bb433-1c2a-441c-9ed9-068712a2a12d" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="ConstantDefaultsAreTranslatedButFunctionsAreBlocked" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProfileServiceTests.SaveProfile_Updates_Existing_Profile_With_Same_Name" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="fcce3533-0892-68aa-6a6d-7ce4b129bfcd">
+      <Execution id="a36c15c4-0aeb-4ae3-8c8e-ea108ab661c1" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProfileServiceTests" name="SaveProfile_Updates_Existing_Profile_With_Same_Name" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.AssessmentAcceptsSupportedEmptyTargetMapping" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="75f0dc50-27d3-a45a-ff73-ef61a424eaa4">
+      <Execution id="039e72fd-ef12-44f6-b02c-173b94dc9af3" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="AssessmentAcceptsSupportedEmptyTargetMapping" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ComparisonAccuracyTests.MaxToFiniteLengthIsHighRisk" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="21497ea2-76c3-b33f-d1ff-f020ae943d50">
+      <Execution id="1a5e33df-7d50-4d06-aceb-9ae95cd2e74f" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ComparisonAccuracyTests" name="MaxToFiniteLengthIsHighRisk" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ExternalProviderIntegrationTests.PostgreSqlCreatesAndVerifiesAnApprovedTable" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="e3db9e3e-2f49-1b68-21e9-3a922e686913">
+      <Execution id="47459e66-53e3-4b55-922f-2c03f3b2e385" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ExternalProviderIntegrationTests" name="PostgreSqlCreatesAndVerifiesAnApprovedTable" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.DecimalOverflowAndGeneratedExpressionsAreRejected" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="146db437-6b09-3d70-0c4a-0d81eae3488c">
+      <Execution id="7b100600-a161-43dc-9b22-c03b6001babe" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="DecimalOverflowAndGeneratedExpressionsAreRejected" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.EnterpriseSecurityTests.UnresolvedAuditBlocksDeploymentUntilExplicitReviewedAcknowledgment" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="1a9336f7-e816-1173-9dac-34ec22d5c207">
+      <Execution id="07580688-e470-4ddc-82b7-5a7e9a38a83c" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.EnterpriseSecurityTests" name="UnresolvedAuditBlocksDeploymentUntilExplicitReviewedAcknowledgment" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SqlDeploymentIntegrationTests.IdentityOnlyChangeIsDetectedAndTableRecreationIsBlocked" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="092c0425-158e-011b-3ba4-534098ba987d">
+      <Execution id="a68093ff-22be-4342-b259-7ff45143a04a" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SqlDeploymentIntegrationTests" name="IdentityOnlyChangeIsDetectedAndTableRecreationIsBlocked" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ComparisonAccuracyTests.MeaningfulTextIsPreserved(source: &quot;SELECT [CaseSensitive]&quot;, target: &quot;SELECT [casesensitive]&quot;)" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="cbd484cd-ca71-5ca4-81d8-cbc4a25ce232">
+      <Execution id="85dffd44-72b2-4b43-8eaf-ab4e46971d2a" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ComparisonAccuracyTests" name="MeaningfulTextIsPreserved" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.UnknownProviderAndInvalidPortAreRejected" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="71e9112d-b258-8a08-24ac-e8984ef54031">
+      <Execution id="36a0eedc-fe05-455d-84c5-a3a65ddefa2f" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="UnknownProviderAndInvalidPortAreRejected" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ComparisonAccuracyTests.FormattingAndCommentsCanBeIgnored(source: &quot;SELECT -- line comment\n 'Keep -- this'&quot;, target: &quot;SELECT 'Keep -- this'&quot;)" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="46f2f0dc-bc18-62fb-8633-e58cd650fa32">
+      <Execution id="fb12c0ce-e2dc-44c9-86f9-51787814a979" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ComparisonAccuracyTests" name="FormattingAndCommentsCanBeIgnored" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ExternalProviderIntegrationTests.PostgreSqlDiagramPreservesCompositeForeignKeyPairs" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="a04b133b-274e-fb2e-51a1-04456e150b02">
+      <Execution id="e6f668ea-616c-4d5d-b1a9-e19dc19640bb" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ExternalProviderIntegrationTests" name="PostgreSqlDiagramPreservesCompositeForeignKeyPairs" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.CanonicalHashPreservesUnicodeBinaryAndNumericValues" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="87d2bfcb-bc80-37d6-e55e-2e2f15ac179a">
+      <Execution id="3a8805cd-2d56-4c03-8439-6ae149a2301b" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="CanonicalHashPreservesUnicodeBinaryAndNumericValues" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaComparisonAndRiskTests.HighRisk_Detected_When_Table_Dropped" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="e7b11b72-adc7-77a1-3ff4-b563f3be42fa">
+      <Execution id="bc5c3aea-44d1-4852-b4a9-1f032ba59a23" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaComparisonAndRiskTests" name="HighRisk_Detected_When_Table_Dropped" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.IdentifiersAreQuoted(provider: &quot;PostgreSql&quot;, expected: &quot;\&quot;a\&quot;\&quot;b\&quot;&quot;, identifier: &quot;a\&quot;b&quot;)" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="f1287e9f-f809-6a01-4661-72a86185f2cb">
+      <Execution id="e772690e-a7b8-407b-a869-03d875d1c9a1" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="IdentifiersAreQuoted" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.ProtectedJournalPersistsAcrossInstancesAndRejectsTampering" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="1267f1b2-7e97-231a-ce5c-3a772fa40a7d">
+      <Execution id="b258ed5e-9321-450b-8610-7fadf8f06531" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="ProtectedJournalPersistsAcrossInstancesAndRejectsTampering" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.MySqlTlsVerifiesIdentityByDefault(provider: &quot;MariaDb&quot;)" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="b06884ab-094c-2a11-1c1e-f6896cf7f2be">
+      <Execution id="fd83bcd7-2bf1-4236-b76f-3827dfec7f8a" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="MySqlTlsVerifiesIdentityByDefault" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProfileServiceTests.ConnectionConfig_ToConnectionString_Uses_Configured_ConnectionTimeout" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="785cf4d9-c203-63ee-fdc1-97e92390c00c">
+      <Execution id="af8c958b-9b70-4def-9f3d-48a3dcf2a3de" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProfileServiceTests" name="ConnectionConfig_ToConnectionString_Uses_Configured_ConnectionTimeout" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaDiagramTests.DiagramProjectionExcludesRoutineBodiesAndDdl" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="c4759a6a-7490-6f19-174c-0eff169ea839">
+      <Execution id="7f4f2830-3d6f-4ae9-8f89-298dc2962e28" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaDiagramTests" name="DiagramProjectionExcludesRoutineBodiesAndDdl" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.PostgreSqlTlsVerifiesIdentityByDefault" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="8865ab3f-ef75-7576-067b-92bc5b68d1f5">
+      <Execution id="a5a75cd7-840d-47c8-8027-85f17a9be92f" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="PostgreSqlTlsVerifiesIdentityByDefault" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ExternalProviderIntegrationTests.MariaDbCreatesAndVerifiesAnApprovedTable" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="a9a34eeb-35fc-bf06-89a2-8ee62b40b867">
+      <Execution id="b15872ab-8a07-4391-954a-57d26d987d03" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ExternalProviderIntegrationTests" name="MariaDbCreatesAndVerifiesAnApprovedTable" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaDiagramTests.SelfReferencesRemainDeclaredRelationships" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="bd6abee2-cb68-a722-ddbe-0d867f4c383e">
+      <Execution id="173006bb-cb90-4a4c-ae6a-c67e9b7b14f6" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaDiagramTests" name="SelfReferencesRemainDeclaredRelationships" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.PreflightTests.FailedDataCheckBlocksInsteadOfPassing" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="a0201d89-7c90-2631-165f-d98d8b944b43">
+      <Execution id="4b9e7b2b-2c7d-44b6-813c-bed2c0e7ed02" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.PreflightTests" name="FailedDataCheckBlocksInsteadOfPassing" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.AFailedOrStaleCopyBatchCannotAdvanceDataOrCheckpoint" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="7060140f-acb0-cccf-941f-173a8cc8e8a6">
+      <Execution id="365e057e-2c97-411d-9f8b-5f2299aa56d1" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="AFailedOrStaleCopyBatchCannotAdvanceDataOrCheckpoint" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProfileServiceTests.LegacyPlaintextPasswordsAreMigratedOnRead" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="89283af8-5fe5-3ec1-a40c-b88e86a2722c">
+      <Execution id="905b00fe-9f21-4c12-856f-2fcd0a190c3f" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProfileServiceTests" name="LegacyPlaintextPasswordsAreMigratedOnRead" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SqlDeploymentIntegrationTests.DacFxDeploysRichSchemaAndPreservesUnselectedTableAndData" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="de135923-eb4c-7321-7cae-bca4fb581641">
+      <Execution id="855630f0-5f3e-4202-8485-a51ca5fc20e1" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SqlDeploymentIntegrationTests" name="DacFxDeploysRichSchemaAndPreservesUnselectedTableAndData" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaDiagramTests.DiagramErrorsIdentifyAuthenticationWithoutEchoingDriverMessages" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="890ee5d1-09f9-0437-a2ba-a2aac9790ffd">
+      <Execution id="f1360f6d-2a7e-4c56-81e3-e5492229c268" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaDiagramTests" name="DiagramErrorsIdentifyAuthenticationWithoutEchoingDriverMessages" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.PreflightTests.NullsAndOversizedValuesBlockExecutionWithCounts" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="b582720f-220c-b84b-b8c3-6cd40d9c62a3">
+      <Execution id="b2e59e06-a531-4920-99a2-50c0f6db6a2b" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.PreflightTests" name="NullsAndOversizedValuesBlockExecutionWithCounts" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SqlDeploymentIntegrationTests.SourceDriftAfterApprovalBlocksDeployment" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="8f0f4f8a-e9c7-5350-5be2-1a6157ba6161">
+      <Execution id="a367c56b-3fbc-4a09-9936-f50fa309d41f" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SqlDeploymentIntegrationTests" name="SourceDriftAfterApprovalBlocksDeployment" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.InvalidUnicodeCannotBeSilentlyReplaced" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="220132e9-6273-2c41-4ac3-318ab83eb8e7">
+      <Execution id="80370e8a-7c5c-4a11-87fc-3e7eb94f03b6" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="InvalidUnicodeCannotBeSilentlyReplaced" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.ExactDecimalNormalizationDoesNotRoundAtDotNetPrecision" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="18043b34-04c5-cd23-20a8-24f10665e408">
+      <Execution id="626c0acc-ccc7-4af8-9745-358ea5769567" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="ExactDecimalNormalizationDoesNotRoundAtDotNetPrecision" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SqlDeploymentIntegrationTests.PreflightCountsNullsAndOversizedValuesBeforeDdl" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="bd89cfe9-f951-7110-b73b-864f78d29cc2">
+      <Execution id="20f3184e-7f93-4752-9775-e84b5e455e0f" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SqlDeploymentIntegrationTests" name="PreflightCountsNullsAndOversizedValuesBeforeDdl" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.MySqlTlsVerifiesIdentityByDefault(provider: &quot;MySql&quot;)" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="71eee5a0-68ef-4313-5bc3-8326bf9b4a23">
+      <Execution id="9fa00916-97c8-4521-9e38-298779451395" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="MySqlTlsVerifiesIdentityByDefault" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaDiagramTests.RelationshipsAreNeverGuessedFromColumnNames" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="00258d46-ccaf-1e8b-8bb0-759243a5384e">
+      <Execution id="6d6e991b-545f-4e9a-9d7f-bab23d3edbc9" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaDiagramTests" name="RelationshipsAreNeverGuessedFromColumnNames" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.EnterpriseSecurityTests.SqlBatchParserPreservesGoInsideStringsAndComments" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="c04875d1-7545-6e01-4c5c-dc7afc39778e">
+      <Execution id="feebb8b4-d38b-4aa8-a993-8b9a09f2f768" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.EnterpriseSecurityTests" name="SqlBatchParserPreservesGoInsideStringsAndComments" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ComparisonAccuracyTests.MeaningfulTextIsPreserved(source: &quot;SELECT 1 &gt;= 2&quot;, target: &quot;SELECT 1 &gt; = 2&quot;)" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="68f859c5-57e0-a6ff-ef63-fbadb9a28576">
+      <Execution id="6086609f-23ff-49d3-b686-e7a46392be98" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ComparisonAccuracyTests" name="MeaningfulTextIsPreserved" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.PreflightTests.EmptyChecksAllowExecution" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="62bf49e4-45d5-3800-935a-e29c9dfb8a1f">
+      <Execution id="083a7199-1894-4ddc-aa9a-79e00e80af8e" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.PreflightTests" name="EmptyChecksAllowExecution" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ExternalProviderIntegrationTests.MySqlCreatesAndVerifiesAnApprovedTable" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="0880faac-e677-daab-a665-b7617e639d99">
+      <Execution id="bf4dd9bb-e95d-4d63-9046-63091cd501fb" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ExternalProviderIntegrationTests" name="MySqlCreatesAndVerifiesAnApprovedTable" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.EnterpriseSecurityTests.AuditDetectsChangesAndTruncation" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="76c59cf6-2f28-e473-f7cb-ea5b20bf456f">
+      <Execution id="e08c7d2e-65e6-47d1-ad8c-d29cdf1505e7" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.EnterpriseSecurityTests" name="AuditDetectsChangesAndTruncation" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.PlanHashBindsMappingsButDoesNotPublishAPasswordHashOracle" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="8804d220-47d8-b9f0-c9f4-ac370a23ad47">
+      <Execution id="d103081a-1f13-478b-992b-cd76937214e1" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="PlanHashBindsMappingsButDoesNotPublishAPasswordHashOracle" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ComparisonAccuracyTests.CreateOrAlterIsNotDuplicated" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="f1587b0f-da8d-d3cc-d735-a07e03221a1c">
+      <Execution id="dbc2bc80-e16e-4309-ac54-0c7b3fdad21e" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ComparisonAccuracyTests" name="CreateOrAlterIsNotDuplicated" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.EnterpriseSecurityTests.InvalidSqlFailsBeforeExecution" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="20c8c8db-abd9-2d5e-e2d1-f7441a2876c2">
+      <Execution id="dcc425e3-b189-45d9-ac76-2bc45a1cc151" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.EnterpriseSecurityTests" name="InvalidSqlFailsBeforeExecution" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.MySqlUnsignedBigintMapsWithoutOverflow" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="2decbd1c-d387-07fb-34e1-4345b0b539af">
+      <Execution id="a8d9b106-c0af-4334-be54-981fda3fdbac" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="MySqlUnsignedBigintMapsWithoutOverflow" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.ApprovalRequiresPauseExclusiveTargetAndExactHash" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="4b482706-ae85-1f08-65d7-6699afd6c485">
+      <Execution id="e923cd75-1056-4f95-9353-90b169f4ec92" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="ApprovalRequiresPauseExclusiveTargetAndExactHash" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.IdentifiersAreQuoted(provider: &quot;MySql&quot;, expected: &quot;`a``b`&quot;, identifier: &quot;a`b&quot;)" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="7a9b91ec-71db-7fb2-a974-47b2a03167d8">
+      <Execution id="7eb9b220-5ed8-40da-96b8-e75c1f4f9a27" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="IdentifiersAreQuoted" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaComparisonAndRiskTests.HighRisk_Detected_When_Column_Dropped" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="710492f6-e14d-df9c-b459-2c59fb16775e">
+      <Execution id="5dd4f583-623e-46c5-8c89-35762f629cd9" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaComparisonAndRiskTests" name="HighRisk_Detected_When_Column_Dropped" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.SchemaDiagramTests.CompositeRelationshipsPreserveColumnPairsAndKeyFlags" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="49704e12-68d3-2df0-f243-9c8cf7129e45">
+      <Execution id="306685b5-2bf9-432d-bac1-b6f4f39bde45" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.SchemaDiagramTests" name="CompositeRelationshipsPreserveColumnPairsAndKeyFlags" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.PreflightTests.UniqueKeyChecksDuplicateGroups" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="abc5c578-2b2c-9530-a257-9ef5e8181a5f">
+      <Execution id="d0d59e89-68c8-42c6-b403-2e9dacd53c37" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.PreflightTests" name="UniqueKeyChecksDuplicateGroups" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.ExistingTargetDataAndObjectsBlockMigration" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="846906b9-a764-0a36-d6ac-5f5c1c0e23fc">
+      <Execution id="9dbd1fc9-f531-4a1f-8daf-f85f3d2ba449" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="ExistingTargetDataAndObjectsBlockMigration" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ProviderAndMigrationTests.MissingPrimaryKeyBlocksResumableMigration" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="ef2b249c-c40e-1521-c864-9fee7a27fb41">
+      <Execution id="5525c47e-4590-4e16-a4a1-f4ea364dc32d" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ProviderAndMigrationTests" name="MissingPrimaryKeyBlocksResumableMigration" />
+    </UnitTest>
+    <UnitTest name="SQLDiff.Tests.ComparisonAccuracyTests.MeaningfulTextIsPreserved(source: &quot;SELECT 'it''s A'&quot;, target: &quot;SELECT 'it''s a'&quot;)" storage="c:\users\kosa598\onedrive - hp inc\projects\myprojects\sqldiff\sqldiff.tests\bin\release\net10.0\sqldiff.tests.dll" id="3e1538b0-0aee-8d89-64d6-03516022f0f8">
+      <Execution id="6652d70f-b432-45d9-bd43-76c2c6f96a16" />
+      <TestMethod codeBase="C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\SQLDiff.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SQLDiff.Tests.ComparisonAccuracyTests" name="MeaningfulTextIsPreserved" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="ff2e7e97-6c1c-fe8c-e882-a2e1aa2f5a6c" executionId="37a2cb6d-8be1-4df4-a227-5fdd7014690e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e52cea05-a816-601e-22eb-854653d11559" executionId="d0c20ab1-cc3e-46d5-8ee2-b1dc8ad68853" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3face80d-c702-7e34-471c-458e44df8188" executionId="a92c1604-d790-494b-9c54-0f4ff3519b11" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8086b334-8e9d-0933-2fc7-b860812e29b4" executionId="49b5c7aa-61e1-4746-962d-6eae84a60795" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="09c95cb3-6f84-29f7-4502-552713120ed2" executionId="04ce6444-f060-4afc-8ada-2c9251f17ec2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="20c8c8db-abd9-2d5e-e2d1-f7441a2876c2" executionId="dcc425e3-b189-45d9-ac76-2bc45a1cc151" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="de135923-eb4c-7321-7cae-bca4fb581641" executionId="855630f0-5f3e-4202-8485-a51ca5fc20e1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2decbd1c-d387-07fb-34e1-4345b0b539af" executionId="a8d9b106-c0af-4334-be54-981fda3fdbac" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a5fe0c20-7ce7-c2bd-b39a-fd81cfe091c9" executionId="1142b712-6026-479c-8f68-0943fa3bc18f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8804d220-47d8-b9f0-c9f4-ac370a23ad47" executionId="d103081a-1f13-478b-992b-cd76937214e1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7060140f-acb0-cccf-941f-173a8cc8e8a6" executionId="365e057e-2c97-411d-9f8b-5f2299aa56d1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="68f859c5-57e0-a6ff-ef63-fbadb9a28576" executionId="6086609f-23ff-49d3-b686-e7a46392be98" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b06884ab-094c-2a11-1c1e-f6896cf7f2be" executionId="fd83bcd7-2bf1-4236-b76f-3827dfec7f8a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="146db437-6b09-3d70-0c4a-0d81eae3488c" executionId="7b100600-a161-43dc-9b22-c03b6001babe" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="890ee5d1-09f9-0437-a2ba-a2aac9790ffd" executionId="f1360f6d-2a7e-4c56-81e3-e5492229c268" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="66c690a4-f805-4597-c2a0-8d13ce07b181" executionId="41cfa099-8cb1-4dcb-8c71-9b3cfd58ebc1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4b482706-ae85-1f08-65d7-6699afd6c485" executionId="e923cd75-1056-4f95-9353-90b169f4ec92" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="249fb174-60d2-73f2-9699-9c48587953d3" executionId="6cb12f3d-7cdc-4997-85a3-191c493606c1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8b39467c-4953-517f-0dc0-c579534966e8" executionId="edc2feb5-efb9-4851-b71b-284e1c8802ee" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="31b963d4-b428-6f4c-d3a0-1c37315a3bf5" executionId="502bb433-1c2a-441c-9ed9-068712a2a12d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="220132e9-6273-2c41-4ac3-318ab83eb8e7" executionId="80370e8a-7c5c-4a11-87fc-3e7eb94f03b6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a04b133b-274e-fb2e-51a1-04456e150b02" executionId="e6f668ea-616c-4d5d-b1a9-e19dc19640bb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="259d1e6d-5206-4288-a2cf-7d5e907eb809" executionId="762fabc6-486b-4319-8272-1a781cfd27b1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="74e70504-af36-38f3-028e-0a8ce690488e" executionId="8cd20749-854e-40c6-ac8e-31c792f58024" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="785cf4d9-c203-63ee-fdc1-97e92390c00c" executionId="af8c958b-9b70-4def-9f3d-48a3dcf2a3de" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1267f1b2-7e97-231a-ce5c-3a772fa40a7d" executionId="b258ed5e-9321-450b-8610-7fadf8f06531" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="89283af8-5fe5-3ec1-a40c-b88e86a2722c" executionId="905b00fe-9f21-4c12-856f-2fcd0a190c3f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="51cd6894-34a8-eb22-b2a9-e60f96955c73" executionId="d10be8ef-4458-4994-ba59-e51fd0ce141c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d1fcffe8-8aed-bff9-2e94-4f4eea7d2841" executionId="5061be16-61ae-4e7d-98f3-c1e2b645d8c8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="389d6314-467e-9945-0c40-de9fe02c63b9" executionId="73732603-eb95-4b2a-9162-d653be9d4236" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0880faac-e677-daab-a665-b7617e639d99" executionId="bf4dd9bb-e95d-4d63-9046-63091cd501fb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="833ef185-0b87-85f8-3e96-73b234374861" executionId="f5dc2e79-02bf-4f94-ae6f-a9b533c50c64" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8ce0883f-49ae-c541-386d-3f88287f8324" executionId="88592365-9ad0-4141-aa56-f09fe6feac23" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="62bf49e4-45d5-3800-935a-e29c9dfb8a1f" executionId="083a7199-1894-4ddc-aa9a-79e00e80af8e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f1587b0f-da8d-d3cc-d735-a07e03221a1c" executionId="dbc2bc80-e16e-4309-ac54-0c7b3fdad21e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8d59f2a9-8803-4444-14ca-35a5f6a03187" executionId="4e4db69d-cd2a-4229-b732-41942567d834" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="49704e12-68d3-2df0-f243-9c8cf7129e45" executionId="306685b5-2bf9-432d-bac1-b6f4f39bde45" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ef2b249c-c40e-1521-c864-9fee7a27fb41" executionId="5525c47e-4590-4e16-a4a1-f4ea364dc32d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9f28ed9b-4ee3-8860-da6e-81430ba32304" executionId="7205feb6-9e5f-48fe-9ed9-f1a1cb41dc24" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="71eee5a0-68ef-4313-5bc3-8326bf9b4a23" executionId="9fa00916-97c8-4521-9e38-298779451395" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="406846b2-6719-d7f6-3507-f3b8ec7e31f4" executionId="65fcb165-8a37-4d9f-be3f-70d37fb2093d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dfc8a1dd-ec9b-8f36-3300-a61444781eb2" executionId="bbdc2fef-005e-4f55-b73c-b999319857fc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e1c0bb90-5be1-c2cd-7a13-7ef9977d13b4" executionId="6098cd6f-f61e-452f-9a0d-26a91a5dfa99" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8a02ca6a-201a-ecad-c0b8-76c113af5e4a" executionId="bed756a0-cf17-44ec-93af-11593ea5c2bf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="00258d46-ccaf-1e8b-8bb0-759243a5384e" executionId="6d6e991b-545f-4e9a-9d7f-bab23d3edbc9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="75f0dc50-27d3-a45a-ff73-ef61a424eaa4" executionId="039e72fd-ef12-44f6-b02c-173b94dc9af3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="71e9112d-b258-8a08-24ac-e8984ef54031" executionId="36a0eedc-fe05-455d-84c5-a3a65ddefa2f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3e1538b0-0aee-8d89-64d6-03516022f0f8" executionId="6652d70f-b432-45d9-bd43-76c2c6f96a16" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8f0f4f8a-e9c7-5350-5be2-1a6157ba6161" executionId="a367c56b-3fbc-4a09-9936-f50fa309d41f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6cc5f07b-981e-2efd-e865-a236877d8fb2" executionId="a529ab09-5867-4d37-9c95-48ddcaf3b39c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9919f488-e604-3ab7-a6e4-1f26ed54a0e8" executionId="7bc67dbc-3f8a-4f5b-b0c0-2b8130556136" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5dac7695-5b4c-b3d9-8b09-4335d047852d" executionId="b7c9816c-cce8-4999-941d-1f62f8adc780" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="21497ea2-76c3-b33f-d1ff-f020ae943d50" executionId="1a5e33df-7d50-4d06-aceb-9ae95cd2e74f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="abc5c578-2b2c-9530-a257-9ef5e8181a5f" executionId="d0d59e89-68c8-42c6-b403-2e9dacd53c37" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cbd484cd-ca71-5ca4-81d8-cbc4a25ce232" executionId="85dffd44-72b2-4b43-8eaf-ab4e46971d2a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="67239db4-e407-45fd-6846-b4681f635f65" executionId="35fab21e-0463-4afa-9ad6-5058437cd095" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7a9b91ec-71db-7fb2-a974-47b2a03167d8" executionId="7eb9b220-5ed8-40da-96b8-e75c1f4f9a27" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a0e3b42d-7693-2ead-b6d6-6f294e712ba8" executionId="0c0e5b0a-72b5-4ed6-845b-adaceea9c506" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b0d39a3f-04c1-f301-0486-76ffc800cd9a" executionId="a2e02637-42dc-4359-be5b-f6c62b09f2c1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="332b66b4-aefd-7a40-02b5-72ec29c3b7bc" executionId="b9218905-1e33-49d6-8e8e-b81059ccb6c6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d0389ca2-550d-67e9-31b7-2746b5092996" executionId="40884e76-078d-4c1b-b7d4-1ba5c802c959" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3c54b7e7-87c2-5ee6-7895-b124fcc71463" executionId="a6206a70-fa8b-421b-bdec-525b02d04354" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="103df94d-d492-f9bc-ed82-bff088594b6c" executionId="4a40386f-6e64-4b5d-aa83-6a87b437bba9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2b76f140-36ac-a2bf-b0b8-d2ae047155b6" executionId="eae96279-43ad-4289-bf8f-d620f6eba0b7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a5bdff30-ed19-f95e-bbb3-a7fa8732167c" executionId="4c8284e1-e92f-40bd-928f-fb898bf9ceb8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c04875d1-7545-6e01-4c5c-dc7afc39778e" executionId="feebb8b4-d38b-4aa8-a993-8b9a09f2f768" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e3db9e3e-2f49-1b68-21e9-3a922e686913" executionId="47459e66-53e3-4b55-922f-2c03f3b2e385" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b582720f-220c-b84b-b8c3-6cd40d9c62a3" executionId="b2e59e06-a531-4920-99a2-50c0f6db6a2b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c4759a6a-7490-6f19-174c-0eff169ea839" executionId="7f4f2830-3d6f-4ae9-8f89-298dc2962e28" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d5a885e2-7bfc-5205-1e26-43620187f301" executionId="903aac4f-c984-4411-ab78-ffef44300450" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a9a34eeb-35fc-bf06-89a2-8ee62b40b867" executionId="b15872ab-8a07-4391-954a-57d26d987d03" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e53a84a0-f625-77a7-5cf0-541402219c93" executionId="6e39ff17-801e-4c2e-a284-60f71d14ae14" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="94c8f0f4-2e4e-86d2-df86-4838e9072946" executionId="602f66f9-79ce-446e-be2a-3086de475195" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="970da135-10b0-cc8f-a099-b6242d1f55e9" executionId="7eafd403-4894-46b6-abcc-794b192f3159" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c5eb15cd-805c-a86c-c75d-d0038a9031a4" executionId="4eaa7862-154d-45a8-a52a-737aa13b116f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fcce3533-0892-68aa-6a6d-7ce4b129bfcd" executionId="a36c15c4-0aeb-4ae3-8c8e-ea108ab661c1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="092c0425-158e-011b-3ba4-534098ba987d" executionId="a68093ff-22be-4342-b259-7ff45143a04a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bd6abee2-cb68-a722-ddbe-0d867f4c383e" executionId="173006bb-cb90-4a4c-ae6a-c67e9b7b14f6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4970b4c9-7a40-dce1-23f9-28970456bebd" executionId="eb6abf35-d328-47fc-961e-f539fd7abb2a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="18043b34-04c5-cd23-20a8-24f10665e408" executionId="626c0acc-ccc7-4af8-9745-358ea5769567" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bdf58dbe-ed52-9e52-09d9-20ef2ab925d6" executionId="31a8a21b-b059-491d-91d4-bf12ac649d20" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f1287e9f-f809-6a01-4661-72a86185f2cb" executionId="e772690e-a7b8-407b-a869-03d875d1c9a1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1a36f526-fd04-e6a6-6423-b8615d976c92" executionId="5883b642-1c3c-49a7-8212-ff7d62e70db0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1a9336f7-e816-1173-9dac-34ec22d5c207" executionId="07580688-e470-4ddc-82b7-5a7e9a38a83c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7a6bbd6a-a189-361b-0952-a24b4075598f" executionId="3dff0ce0-ae9e-4196-bdf2-5b2867661315" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="76c59cf6-2f28-e473-f7cb-ea5b20bf456f" executionId="e08c7d2e-65e6-47d1-ad8c-d29cdf1505e7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="87d2bfcb-bc80-37d6-e55e-2e2f15ac179a" executionId="3a8805cd-2d56-4c03-8439-6ae149a2301b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8c81631e-5fca-aabc-30e2-9abcd7bcd7ee" executionId="455a516c-e553-45a3-857d-1a94ebe2643f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="846906b9-a764-0a36-d6ac-5f5c1c0e23fc" executionId="9dbd1fc9-f531-4a1f-8daf-f85f3d2ba449" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="710492f6-e14d-df9c-b459-2c59fb16775e" executionId="5dd4f583-623e-46c5-8c89-35762f629cd9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ca71b781-f2da-0e92-7828-f9dea4059f23" executionId="a25e764f-3f09-4481-b755-624e1aa2b677" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bd89cfe9-f951-7110-b73b-864f78d29cc2" executionId="20f3184e-7f93-4752-9775-e84b5e455e0f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="46f2f0dc-bc18-62fb-8633-e58cd650fa32" executionId="fb12c0ce-e2dc-44c9-86f9-51787814a979" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e7b11b72-adc7-77a1-3ff4-b563f3be42fa" executionId="bc5c3aea-44d1-4852-b4a9-1f032ba59a23" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8865ab3f-ef75-7576-067b-92bc5b68d1f5" executionId="a5a75cd7-840d-47c8-8027-85f17a9be92f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="941f1e34-be31-bd6f-284c-9f3ed3fde199" executionId="629afa0d-a530-46dd-8796-9393c5f3be8b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fa5d1722-0a81-a102-d04e-a0c79ec68595" executionId="cbb8234c-b1b1-4c9f-bb85-fca12ef26162" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a0201d89-7c90-2631-165f-d98d8b944b43" executionId="4b9e7b2b-2c7d-44b6-813c-bed2c0e7ed02" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1aeead72-bee3-7f69-94c1-ed7b78c00890" executionId="62443b2a-f6d0-42ec-968c-b8289285ca07" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="99" executed="85" passed="85" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.14)&#xD;
+[xUnit.net 00:00:00.11]   Discovering: SQLDiff.Tests&#xD;
+[xUnit.net 00:00:00.18]   Discovered:  SQLDiff.Tests&#xD;
+[xUnit.net 00:00:00.22]   Starting:    SQLDiff.Tests&#xD;
+[xUnit.net 00:00:00.29]       Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.&#xD;
+[xUnit.net 00:00:00.29]       Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.&#xD;
+[xUnit.net 00:00:00.29]       Set SQLDIFF_TEST_MYSQL to JSON test connection config or SQLDIFF_TEST_MYSQL_PROFILE to a saved profile name/ID. Tests create/drop disposable databases only.&#xD;
+[xUnit.net 00:00:00.31]       Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.&#xD;
+[xUnit.net 00:00:00.31]       Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.&#xD;
+[xUnit.net 00:00:00.31]       Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.&#xD;
+Test 'SQLDiff.Tests.ExternalProviderIntegrationTests.MySqlCreatesAndVerifiesAnApprovedTable' was skipped in the test run.&#xD;
+Test 'SQLDiff.Tests.ProviderCatalogIntegrationTests.DiagramUsesVisibleMetadataWithoutRequiringDatabaseWidePrivilegesOrReadingRows' was skipped in the test run.&#xD;
+Test 'SQLDiff.Tests.SqlDeploymentIntegrationTests.EditedWrongTargetAndRollbackRequestsAreRejectedAndPlansCannotReplay' was skipped in the test run.&#xD;
+Test 'SQLDiff.Tests.SqlDeploymentIntegrationTests.SourceDriftAfterApprovalBlocksDeployment' was skipped in the test run.&#xD;
+Test 'SQLDiff.Tests.ProviderCatalogIntegrationTests.SqlCatalogPreservesIdentityComputedConstraintsAndForeignKeyOrder' was skipped in the test run.&#xD;
+Test 'SQLDiff.Tests.SqlDeploymentIntegrationTests.PreflightCountsNullsAndOversizedValuesBeforeDdl' was skipped in the test run.&#xD;
+[xUnit.net 00:00:00.32]       Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.&#xD;
+[xUnit.net 00:00:00.32]       Provide dedicated SQL Server and MySQL test connections for cross-engine qualification.&#xD;
+[xUnit.net 00:00:00.32]       Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.&#xD;
+[xUnit.net 00:00:00.32]       Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.&#xD;
+[xUnit.net 00:00:00.32]       Set SQLDIFF_TEST_SERVER to a dedicated SQL Server instance. Tests create and drop only random SQLDiff_IT_ databases.&#xD;
+[xUnit.net 00:00:00.32]       Set SQLDIFF_TEST_POSTGRESQL to JSON test connection config or SQLDIFF_TEST_POSTGRESQL_PROFILE to a saved profile name/ID. Tests create/drop disposable databases only.&#xD;
+[xUnit.net 00:00:00.32]       Set SQLDIFF_TEST_POSTGRESQL to JSON test connection config or SQLDIFF_TEST_POSTGRESQL_PROFILE to a saved profile name/ID. Tests create/drop disposable databases only.&#xD;
+[xUnit.net 00:00:00.32]       Set SQLDIFF_TEST_MARIADB to JSON test connection config or SQLDIFF_TEST_MARIADB_PROFILE to a saved profile name/ID. Tests create/drop disposable databases only.&#xD;
+Test 'SQLDiff.Tests.SqlDeploymentIntegrationTests.DacFxDeploysRichSchemaAndPreservesUnselectedTableAndData' was skipped in the test run.&#xD;
+Test 'SQLDiff.Tests.ExternalProviderIntegrationTests.OfflineMigrationResumesAndValidatesOrRejectsTargetTampering' was skipped in the test run.&#xD;
+Test 'SQLDiff.Tests.SqlDeploymentIntegrationTests.AuditTamperingBlocksBeforeDdl' was skipped in the test run.&#xD;
+Test 'SQLDiff.Tests.SqlDeploymentIntegrationTests.SqlErrorRollsBackOpenFixtureTransactionAcrossBatches' was skipped in the test run.&#xD;
+Test 'SQLDiff.Tests.SqlDeploymentIntegrationTests.IdentityOnlyChangeIsDetectedAndTableRecreationIsBlocked' was skipped in the test run.&#xD;
+Test 'SQLDiff.Tests.ExternalProviderIntegrationTests.PostgreSqlDiagramPreservesCompositeForeignKeyPairs' was skipped in the test run.&#xD;
+Test 'SQLDiff.Tests.ExternalProviderIntegrationTests.PostgreSqlCreatesAndVerifiesAnApprovedTable' was skipped in the test run.&#xD;
+Test 'SQLDiff.Tests.ExternalProviderIntegrationTests.MariaDbCreatesAndVerifiesAnApprovedTable' was skipped in the test run.&#xD;
+info: Microsoft.Hosting.Lifetime[14]&#xD;
+      Now listening on: http://127.0.0.1:63570&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Production&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\KoSa598\OneDrive - HP Inc\Projects\MyProjects\SQLDiff\SQLDiff.Tests\bin\Release\net10.0\&#xD;
+warn: SQLDiff.Api.Controllers.SchemaDiagramController[0]&#xD;
+      Schema diagram failure 0HNPRT1INQUJA:00000004: ConnectionSettings, stage Configuration, database code (null)&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+[xUnit.net 00:00:03.63]   Finished:    SQLDiff.Tests&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="HP-5CG4484Q9K" outcome="Warning" timestamp="2026-11-06T14:59:02.5809348+05:30">
+        <Text>[xUnit.net 00:00:00.29]     SQLDiff.Tests.ProviderCatalogIntegrationTests.DiagramUsesVisibleMetadataWithoutRequiringDatabaseWidePrivilegesOrReadingRows [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="HP-5CG4484Q9K" outcome="Warning" timestamp="2026-11-06T14:59:02.5813286+05:30">
+        <Text>[xUnit.net 00:00:00.29]     SQLDiff.Tests.SqlDeploymentIntegrationTests.EditedWrongTargetAndRollbackRequestsAreRejectedAndPlansCannotReplay [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="HP-5CG4484Q9K" outcome="Warning" timestamp="2026-11-06T14:59:02.5813608+05:30">
+        <Text>[xUnit.net 00:00:00.29]     SQLDiff.Tests.ExternalProviderIntegrationTests.MySqlCreatesAndVerifiesAnApprovedTable [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="HP-5CG4484Q9K" outcome="Warning" timestamp="2026-11-06T14:59:02.5835576+05:30">
+        <Text>[xUnit.net 00:00:00.31]     SQLDiff.Tests.SqlDeploymentIntegrationTests.SourceDriftAfterApprovalBlocksDeployment [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="HP-5CG4484Q9K" outcome="Warning" timestamp="2026-11-06T14:59:02.5836330+05:30">
+        <Text>[xUnit.net 00:00:00.31]     SQLDiff.Tests.ProviderCatalogIntegrationTests.SqlCatalogPreservesIdentityComputedConstraintsAndForeignKeyOrder [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="HP-5CG4484Q9K" outcome="Warning" timestamp="2026-11-06T14:59:02.5844020+05:30">
+        <Text>[xUnit.net 00:00:00.31]     SQLDiff.Tests.SqlDeploymentIntegrationTests.PreflightCountsNullsAndOversizedValuesBeforeDdl [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="HP-5CG4484Q9K" outcome="Warning" timestamp="2026-11-06T14:59:02.6326018+05:30">
+        <Text>[xUnit.net 00:00:00.32]     SQLDiff.Tests.SqlDeploymentIntegrationTests.DacFxDeploysRichSchemaAndPreservesUnselectedTableAndData [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="HP-5CG4484Q9K" outcome="Warning" timestamp="2026-11-06T14:59:02.6326925+05:30">
+        <Text>[xUnit.net 00:00:00.32]     SQLDiff.Tests.ExternalProviderIntegrationTests.OfflineMigrationResumesAndValidatesOrRejectsTargetTampering [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="HP-5CG4484Q9K" outcome="Warning" timestamp="2026-11-06T14:59:02.6327695+05:30">
+        <Text>[xUnit.net 00:00:00.32]     SQLDiff.Tests.SqlDeploymentIntegrationTests.AuditTamperingBlocksBeforeDdl [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="HP-5CG4484Q9K" outcome="Warning" timestamp="2026-11-06T14:59:02.6328493+05:30">
+        <Text>[xUnit.net 00:00:00.32]     SQLDiff.Tests.SqlDeploymentIntegrationTests.SqlErrorRollsBackOpenFixtureTransactionAcrossBatches [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="HP-5CG4484Q9K" outcome="Warning" timestamp="2026-11-06T14:59:02.6329377+05:30">
+        <Text>[xUnit.net 00:00:00.32]     SQLDiff.Tests.SqlDeploymentIntegrationTests.IdentityOnlyChangeIsDetectedAndTableRecreationIsBlocked [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="HP-5CG4484Q9K" outcome="Warning" timestamp="2026-11-06T14:59:02.6330346+05:30">
+        <Text>[xUnit.net 00:00:00.32]     SQLDiff.Tests.ExternalProviderIntegrationTests.PostgreSqlDiagramPreservesCompositeForeignKeyPairs [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="HP-5CG4484Q9K" outcome="Warning" timestamp="2026-11-06T14:59:02.6331369+05:30">
+        <Text>[xUnit.net 00:00:00.32]     SQLDiff.Tests.ExternalProviderIntegrationTests.PostgreSqlCreatesAndVerifiesAnApprovedTable [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="HP-5CG4484Q9K" outcome="Warning" timestamp="2026-11-06T14:59:02.6332108+05:30">
+        <Text>[xUnit.net 00:00:00.32]     SQLDiff.Tests.ExternalProviderIntegrationTests.MariaDbCreatesAndVerifiesAnApprovedTable [SKIP]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "timestampUtc": "2026-11-05T14:44:50.3001324+00:00",
+  "checks": {
+    "DotNetRuntime": ".NET 10.0.14",
+    "WebView2": "156.0.4314.58",
+    "ProtectedApi": "Passed",
+    "ProtectedMigrationJournal": "Passed",
+    "EmbeddedLicenseArchive": "Passed",
+    "EmbeddedFrontend": "Passed",
+    "DacFxOfflineComparison": "Passed",
+    "SqlBatchParser": "Passed",
+    "Driver_SqlServer": "Microsoft.Data.SqlClient.SqlConnection",
+    "Driver_PostgreSql": "Npgsql.NpgsqlConnection",
+    "Driver_MySql": "MySqlConnector.MySqlConnection",
+    "Driver_MariaDb": "MySqlConnector.MySqlConnection",
+    "BinlogPackage": "4.0.1.0",
+    "WorkerOwnershipAndPersistence": "Passed",
+    "HeadlessProcessStartup": "Passed"
+  }
+}

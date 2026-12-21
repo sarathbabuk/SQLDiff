@@ -1,0 +1,9 @@
+{
+  "Version": "2.1.0-alpha.1",
+  "DistributionEntries": 1,
+  "Bytes": 95855003,
+  "Sha256": "09AFD131C8406B418BCD80FAC67C330A7AD6EDDB3FE0CF509AF43EB895CBADD8",
+  "BundleSelfTest": true,
+  "SchemaDiagram": "Passed",
+  "Report": "C:\\Users\\KoSa598\\OneDrive - HP Inc\\Projects\\MyProjects\\SQLDiff\\SQLDiff.Desktop\\.implementation\\verification\\bundle-schema-diagram.json"
+}

@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Microsoft.SqlServer.DacFx</id>
+    <version>170.5.96</version>
+    <title>Microsoft SQL Server Data-Tier Application Framework</title>
+    <authors>Microsoft</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">license.txt</license>
+    <licenseUrl>https://aka.ms/deprecateLicenseUrl</licenseUrl>
+    <icon>nuspecicon.png</icon>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/microsoft/DacFx</projectUrl>
+    <iconUrl>http://s.gravatar.com/avatar/6f39d8562df0a3509a8240fb281bc5bd?s=80</iconUrl>
+    <description>The Microsoft SQL Server Data-Tier Application Framework (DacFx) is a .NET library which provides application lifecycle services for database development and management for Microsoft SQL databases. DacFx supports various database deployment and management scenarios, including extracting / exporting a live database to a DAC package, deploying a DAC package to a new or existing database, and migrating from on-premises to Microsoft Azure. DacFx can target all supported versions of SQL Server, as well as Microsoft Azure SQL and SQL in Fabric. If you would like to use DacFx functionality from the command-line for creating and deploying .dacpac and .bacpac packages, please use the [SqlPackage](https://www.nuget.org/packages/Microsoft.SqlPackage) CLI as a dotnet tool or downloadable exe. Learn more about SqlPackage from http://aka.ms/sqlpackage.</description>
+    <releaseNotes>https://go.microsoft.com/fwlink/?linkid=2037848</releaseNotes>
+    <copyright>© Microsoft Corporation. All rights reserved.</copyright>
+    <tags>SQL Dac DacFx Dacpac Bacpac DevOps database</tags>
+    <repository type="git" url="https://github.com/microsoft/DacFx" commit="734bf28f08f22c5b8c346dc5eb7137b4593b6a07" />
+    <dependencies>
+      <group targetFramework="net10.0">
+        <dependency id="Azure.Storage.Blobs" version="12.18.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.ApplicationInsights" version="2.23.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Build" version="15.9.20" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Build.Framework" version="15.9.20" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Build.Utilities.Core" version="15.9.20" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Data.SqlClient" version="6.1.5" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.SqlServer.TransactSql.ScriptDom" version="180.102.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.SqlServer.Types" version="170.1000.7" exclude="Build,Analyzers" />
+        <dependency id="System.ComponentModel.Composition" version="8.0.0" exclude="Build,Analyzers" />
+        <dependency id="System.IO.Packaging" version="8.0.1" exclude="Build,Analyzers" />
+        <dependency id="System.Runtime.Caching" version="8.0.1" exclude="Build,Analyzers" />
+        <dependency id="System.Security.Permissions" version="8.0.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework=".NETFramework4.7.2">
+        <dependency id="Azure.Storage.Blobs" version="12.18.0" />
+        <dependency id="Microsoft.Data.SqlClient" version="6.1.5" />
+        <dependency id="System.Security.Permissions" version="8.0.0" />
+        <dependency id="Microsoft.SqlServer.Types" version="170.1000.7" />
+        <dependency id="Microsoft.ApplicationInsights" version="2.23.0" />
+        <dependency id="Microsoft.SqlServer.TransactSql.ScriptDom" version="180.102.0" />
+      </group>
+      <group targetFramework="net8.0">
+        <dependency id="Azure.Storage.Blobs" version="12.18.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.ApplicationInsights" version="2.23.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Build" version="15.9.20" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Build.Framework" version="15.9.20" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Build.Utilities.Core" version="15.9.20" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Data.SqlClient" version="6.1.5" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.SqlServer.TransactSql.ScriptDom" version="180.102.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.SqlServer.Types" version="170.1000.7" exclude="Build,Analyzers" />
+        <dependency id="System.ComponentModel.Composition" version="8.0.0" exclude="Build,Analyzers" />
+        <dependency id="System.IO.Packaging" version="8.0.1" exclude="Build,Analyzers" />
+        <dependency id="System.Runtime.Caching" version="8.0.1" exclude="Build,Analyzers" />
+        <dependency id="System.Security.Permissions" version="8.0.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Azure.Storage.Blobs" version="12.18.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.ApplicationInsights" version="2.23.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Build" version="15.9.20" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Build.Framework" version="15.9.20" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Build.Utilities.Core" version="15.9.20" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Data.SqlClient" version="6.1.5" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.SqlServer.TransactSql.ScriptDom" version="180.102.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.SqlServer.Types" version="170.1000.7" exclude="Build,Analyzers" />
+        <dependency id="System.ComponentModel.Composition" version="8.0.0" exclude="Build,Analyzers" />
+        <dependency id="System.IO.Packaging" version="8.0.1" exclude="Build,Analyzers" />
+        <dependency id="System.Runtime.Caching" version="8.0.1" exclude="Build,Analyzers" />
+        <dependency id="System.Security.Permissions" version="8.0.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+    <frameworkAssemblies>
+      <frameworkAssembly assemblyName="System.Data.Common" targetFramework=".NETFramework4.7.2" />
+      <frameworkAssembly assemblyName="System.IO.Compression" targetFramework=".NETFramework4.7.2" />
+      <frameworkAssembly assemblyName="System.Runtime.InteropServices.RuntimeInformation" targetFramework=".NETFramework4.7.2" />
+      <frameworkAssembly assemblyName="System.Text.RegularExpressions" targetFramework=".NETFramework4.7.2" />
+    </frameworkAssemblies>
+  </metadata>
+</package>

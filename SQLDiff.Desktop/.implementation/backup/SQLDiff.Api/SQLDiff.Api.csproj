@@ -1,0 +1,57 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <OutputType>Library</OutputType>
+    <StaticWebAssetsEnabled>false</StaticWebAssetsEnabled>
+    <EnableDefaultContentItems>false</EnableDefaultContentItems>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <SpaRoot>..\SQLDiff.Client\</SpaRoot>
+    <DefaultItemExcludes>$(DefaultItemExcludes);$(SpaRoot)node_modules\**</DefaultItemExcludes>
+    <GenerateEmbeddedFilesManifest>true</GenerateEmbeddedFilesManifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.14" />
+    <PackageReference Include="Microsoft.SqlServer.DacFx" Version="170.5.96" />
+    <PackageReference Include="Microsoft.SqlServer.TransactSql.ScriptDom" Version="180.117.0" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.5" />
+    <PackageReference Include="Microsoft.Extensions.FileProviders.Embedded" Version="10.0.0" />
+  </ItemGroup>
+
+  <ItemGroup><Content Include="appsettings*.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" /></ItemGroup>
+
+  <!-- Build React Client and copy into API wwwroot directory before building so they are compiled as embedded resources -->
+  <Target Name="BuildSpaAndEmbed" BeforeTargets="PrepareForBuild" Condition="'$(SkipSpaBuild)' != 'true'">
+    <!-- Ensure Node.js is installed -->
+    <Exec Command="node --version" ContinueOnError="true" IgnoreExitCode="true">
+      <Output TaskParameter="ExitCode" PropertyName="NodeErrorCode" />
+    </Exec>
+    <Error Condition="'$(NodeErrorCode)' != '0'" Text="Node.js is required to build this project." />
+
+    <!-- Build React SPA -->
+    <Exec ConsoleToMSBuild="true" Command="npm ci --ignore-scripts" WorkingDirectory="$(SpaRoot)" Condition="!Exists('$(SpaRoot)node_modules')" />
+    <Exec ConsoleToMSBuild="true" Command="npm run build" WorkingDirectory="$(SpaRoot)" />
+
+    <ItemGroup>
+      <SpaDistFiles Include="$(SpaRoot)dist\**\*.*" />
+    </ItemGroup>
+
+    <Copy SourceFiles="@(SpaDistFiles)" 
+          DestinationFiles="@(SpaDistFiles->'wwwroot\%(RecursiveDir)%(Filename)%(Extension)')" 
+          SkipUnchangedFiles="true" />
+
+
+  </Target>
+
+  <Target Name="RegisterWebResources" BeforeTargets="PrepareForBuild" DependsOnTargets="BuildSpaAndEmbed">
+    <ItemGroup>
+      <CurrentSpaFiles Include="$(SpaRoot)dist\**\*.*" />
+      <EmbeddedResource Include="@(CurrentSpaFiles->'wwwroot\%(RecursiveDir)%(Filename)%(Extension)')" />
+    </ItemGroup>
+  </Target>
+</Project>

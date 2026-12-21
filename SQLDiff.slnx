@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="SQLDiff.Api/SQLDiff.Api.csproj" />
+  <Project Path="SQLDiff.Desktop/SQLDiff.Desktop.csproj" />
+  <Project Path="SQLDiff.Tests/SQLDiff.Tests.csproj" />
+  <Project Path="SQLDiff.Cli/SQLDiff.Cli.csproj" />
+</Solution>
+
